@@ -1,0 +1,18 @@
+# Runnable acceptance plan
+
+Master owns lifecycle. Use `/tmp/shadecraft-qa.env`, project `sc_accept_20261213`, gateway 18080. Never touch existing workloads. Fresh-start project `sc_fresh_20261213`, port 18081. Generate independent secrets in ignored/external env files. Before fixture mutations assert SELECT DATABASE() matches explicit isolated database. Run serialized except deliberate concurrency. Implementation of the following runners belongs to QA; until present these are planned commands, not passing evidence.
+
+1. `docker compose --env-file /tmp/shadecraft-qa.env -p sc_accept_20261213 config --quiet`
+2. `docker compose --env-file /tmp/shadecraft-qa.env -p sc_accept_20261213 up --build -d --wait`
+3. `docker compose --env-file /tmp/shadecraft-qa.env -p sc_accept_20261213 ps`; require five healthy services. Inspect non-root runtimes, grants, paths, seven InnoDB tables, eight products, zero orders.
+4. Run inventory and orders pytest in container test targets or isolated venv (final runner commands added when delivered). Unit coverage: strict quantities, duplicates/limits, email/address/payment, aggregate Decimal rounding, inclusive shipping threshold, two-product quote.
+5. QA real-MySQL/gateway runner: list/lookup/search, mixed stock no writes, quote no writes, 201 joined detail consistency and exact stock decrement, unknown product 404, validation 422, stock 409, unavailable inventory 503.
+6. Transaction evidence: P stock 1/Q stock >=2. A prepares P+Q; B buys P. Capture baseline AFTER B commit: all five transactional tables and stock for both products. A stale POST through NGINX yields 409 with byte-equivalent baseline; cart preserved in browser. Separate Python test-only fault after first write proves rollback. Concurrent final-unit requests yield one sale; controlled precheck barrier additionally exercises locking after both prechecks pass.
+7. Browser automation with locally pinned Playwright and `/usr/bin/chromium` (avoid global mise wrapper): all navigation, direct /shop refresh, screenshots 390/1440, cart add twice/edit/remove/reload/empty, IDs+quantities-only storage, inline validation and back/next, mock payment, fresh quote on edit, pending-click protection, confirmation clear/refetch, recoverable 409/422/503, timeout without retry, DB price change visible after refresh, loading/empty/error/out-of-stock, explicit simulated contact success. Use separate browser contexts for A/B stale cart.
+8. Compare screenshots with relevant exported prototype layers; no full-screen original exists. Record inferred positions/font approximations. Save labeled comparisons in docs/evidence/ui/ and exact 678-row map references. Assess keyboard/focus/labels/contrast/overflow.
+9. E03 follow final README verbatim with fresh project. After purchase save DB order+stock snapshot, stop/start WITHOUT removing volumes, compare persistence. Do not reseed on restart.
+10. E04/E05 audit report, sources, exact prompt log, evidence, demo 5–8 minutes. Student supplies personal reflection/review, recording and GitHub access check. No publish/submit.
+
+Evidence files: docs/evidence/qa/{commands.jsonl,unit-output.txt,integration-output.txt,browser-results.json}; success/stale-cart/rollback/concurrency/persistence before/after JSON. Each actual command logs timestamp, sanitized command, exit status and output path. No raw secrets or request PII. Synthetic inputs only.
+
+Prerequisites observed: Docker usable with escalation; Chromium installed; no pytest/pymysql/httpx host modules; global playwright wrapper timed out attempting installation. Use pinned container/local dependencies. Scheduler-only `python3 -B tools/test_loop.py` passed 2 tests and does not validate storefront.

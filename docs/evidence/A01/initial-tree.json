@@ -1,0 +1,3417 @@
+[
+  {
+    "path": "AGENTS.md",
+    "bytes": 26332,
+    "sha256": "c847d03571c4d332b9f881697d337c175e33cf3f08ea5f1089b4af5bcaf23263"
+  },
+  {
+    "path": "Prototype/About us/A lifelong maker inspired by the spaces that bring people together..png",
+    "bytes": 4539,
+    "sha256": "96730d303d7f0989d7113e07d431c287c456c4decc00e97f195a784399cbe9a4"
+  },
+  {
+    "path": "Prototype/About us/AWNINGS.png",
+    "bytes": 815,
+    "sha256": "c79ac4f34581063d0e98c65d384c5aaef203e163ba56bc3f98c0a3ade2c792c8"
+  },
+  {
+    "path": "Prototype/About us/Announcement.png",
+    "bytes": 443,
+    "sha256": "a01133338b37646615abd8ebb35025e259154e10b8551f8156338897de819e6f"
+  },
+  {
+    "path": "Prototype/About us/Architectural hero.png",
+    "bytes": 1576577,
+    "sha256": "926dc08dd7ddb3987eb0331072efb59d27e63fd3fcb02421350c9195a87b37c2"
+  },
+  {
+    "path": "Prototype/About us/Better living begins outdoors..png",
+    "bytes": 9031,
+    "sha256": "a4ed9b3ad3a3a4e1d51319772034dae935be7e20c7b2a16617e8b7605132c07f"
+  },
+  {
+    "path": "Prototype/About us/Built with care, for years to come..png",
+    "bytes": 8238,
+    "sha256": "404e0210c3f4210476f03bca16123b7d125b78e863e1e28ecd3af28ae052204e"
+  },
+  {
+    "path": "Prototype/About us/COMPANY About us Contact us Shipping & returns Warranty.png",
+    "bytes": 3291,
+    "sha256": "54b836f100fb9b5f053265a0c50e36e066be7ab7d88353f2494dcf99b8b94c50"
+  },
+  {
+    "path": "Prototype/About us/Complimentary shipping on orders over $1,000.png",
+    "bytes": 1764,
+    "sha256": "66a3f12194f51ed539ca543e99dc0b9a1ac050ac95f53166a20089d54612a7f5"
+  },
+  {
+    "path": "Prototype/About us/Daniel Brooks.png",
+    "bytes": 1906,
+    "sha256": "989a330f46858e8e619326a8c53886639158601b8a4550412c03b4a21f45f680"
+  },
+  {
+    "path": "Prototype/About us/Daniel leads a thoughtful, dependable customer experience..png",
+    "bytes": 3822,
+    "sha256": "83c22d19b6a14809292fb45c592821b0108ff6f1338b19cb81db55c1709b0126"
+  },
+  {
+    "path": "Prototype/About us/Designed for comfort. Built for the outdoors..png",
+    "bytes": 3576,
+    "sha256": "7d0545fec0685b88654aee0c14e4cfe18047e312a9c0cb8cfd2a520bfda47f1e"
+  },
+  {
+    "path": "Prototype/About us/Director of Operations.png",
+    "bytes": 1793,
+    "sha256": "66fc268e8fe86da169643a4f763251d543790c0a5603d92e598b34b6036fe4a5"
+  },
+  {
+    "path": "Prototype/About us/Director of Product Design.png",
+    "bytes": 2014,
+    "sha256": "41b16a5bbdbc4cac17198030c5240a1293957f136fc40f19c20d92dd03bac5fb"
+  },
+  {
+    "path": "Prototype/About us/Footer.png",
+    "bytes": 2412,
+    "sha256": "31e80e397e4985820227f5b7e40002c2b5675b0d3414c242ff2d015a68881ec2"
+  },
+  {
+    "path": "Prototype/About us/Founded on the belief that the best spaces extend beyond four walls, ShadeCraft began with one simple ambition_ to make exceptional outdoor comfort more accessible..png",
+    "bytes": 14077,
+    "sha256": "17c40b50dd8ae33ea45870cec0ad115c00b85c455bb69c79cb0ded85b9fb9bda"
+  },
+  {
+    "path": "Prototype/About us/Founder and CEO.png",
+    "bytes": 1509,
+    "sha256": "a9c5f634fd213936104eeef029dc5a232f76d42d8682baba1da91b56d4c6d00b"
+  },
+  {
+    "path": "Prototype/About us/GET IN TOUCH support@shadecraft.example (800) 555-0142 Mon\u2013Fri, 9am\u20135pm ET.png",
+    "bytes": 4302,
+    "sha256": "9314ab8765982ee57a7add11452a1296edaff88e7f71f2346cf786debb982ab8"
+  },
+  {
+    "path": "Prototype/About us/Hero shade.png",
+    "bytes": 4196,
+    "sha256": "2604c394e9c7728e46d017ab338f3fc40043b89167452a8d2d80f2a27543c2e7"
+  },
+  {
+    "path": "Prototype/About us/James Sullivan.png",
+    "bytes": 2109,
+    "sha256": "e4aad3ecad91020da03d08b221a244f3b8d047dcd616fdb40ac7bb1b24205a48"
+  },
+  {
+    "path": "Prototype/About us/Meet our leadership.png",
+    "bytes": 5112,
+    "sha256": "6d134ebc6dbc3891ed24962ee34f76a8188bd353b556d6456c5a6c3e5cb8c05c"
+  },
+  {
+    "path": "Prototype/About us/Mission.png",
+    "bytes": 2086,
+    "sha256": "ecfec9470dc988f457ed620793912074e9f8a4bf89c3deda696afd72a7e6c22e"
+  },
+  {
+    "path": "Prototype/About us/Nav \u00b7 About Us.png",
+    "bytes": 952,
+    "sha256": "e8c004d6f33e586308aac64aa8ad44b1bea5ff649bce82792ff3aff7e5ac3fef"
+  },
+  {
+    "path": "Prototype/About us/Nav \u00b7 Cart.png",
+    "bytes": 951,
+    "sha256": "1f5e18259ea93e7514ed4e730d1a6fa8b5cbf2d619ff6d7f75ede335c5995c79"
+  },
+  {
+    "path": "Prototype/About us/Nav \u00b7 Contact Us.png",
+    "bytes": 1139,
+    "sha256": "15d8bf3fe192f4ff9c0ef859d001d73cda945afc14193e592e6b9ada71d1fb4d"
+  },
+  {
+    "path": "Prototype/About us/Nav \u00b7 Home.png",
+    "bytes": 608,
+    "sha256": "336af4b16790568df1fa62cec7c25fef649fbbc43ebce2e2c16713d5a4f664ca"
+  },
+  {
+    "path": "Prototype/About us/Nav \u00b7 Shop.png",
+    "bytes": 703,
+    "sha256": "951748147db21d4ca261134b93eb16fcb963ec399d912f8a82288940bb03251e"
+  },
+  {
+    "path": "Prototype/About us/Navigation.png",
+    "bytes": 814,
+    "sha256": "49ef8afb002dc8e86b4d97010f5f4dedf5555c8037d3588dc748a42ce5561ce3"
+  },
+  {
+    "path": "Prototype/About us/OUR MISSION.png",
+    "bytes": 1195,
+    "sha256": "e4d6d6fe2e02527309ddb61827c8edf9051047b42aed38c1c21b18e60df7725b"
+  },
+  {
+    "path": "Prototype/About us/OUR PURPOSE.png",
+    "bytes": 1190,
+    "sha256": "5e2953d35fd088038d69c5285fa0684df0397e8810ba49cdac8724cf52440a72"
+  },
+  {
+    "path": "Prototype/About us/OUR STORY.png",
+    "bytes": 642,
+    "sha256": "32ab5d4c0627a465bf208312b174fe0044c5563f2b20a3f01c3bec96b9f5ca48"
+  },
+  {
+    "path": "Prototype/About us/Olivia Bennett.png",
+    "bytes": 1910,
+    "sha256": "b8d8650fc570bb89823f3ba60f9e2e34e6d5db3dc2e175536924db8f6486ee86"
+  },
+  {
+    "path": "Prototype/About us/Olivia brings a material-led approach to timeless outdoor design..png",
+    "bytes": 4342,
+    "sha256": "991a04a973a9647244b1a028cd554497fe53d1165f564d3e74d872ff6335d83f"
+  },
+  {
+    "path": "Prototype/About us/Portrait \u00b7 Daniel Brooks.png",
+    "bytes": 223749,
+    "sha256": "2cc2781b5beaf40bbfd6f8026c1f802fd955d0248d7688842fd38fd238167863"
+  },
+  {
+    "path": "Prototype/About us/Portrait \u00b7 James Sullivan.png",
+    "bytes": 224044,
+    "sha256": "b6235e0dc70f7971e05c0bc9229c7c9427f234ee47448b80b513c6eeb667f631"
+  },
+  {
+    "path": "Prototype/About us/Portrait \u00b7 Olivia Bennett.png",
+    "bytes": 209936,
+    "sha256": "2961e1ed702cb5a57021f1058c3bb9c3769cb5381c9894b81b4aa1639d812ad0"
+  },
+  {
+    "path": "Prototype/About us/Privacy Policy Terms.png",
+    "bytes": 1528,
+    "sha256": "81059af6cb3b2b2f7c83e38f6358cc3d262e27e220f0e208c33bdd59fea06f3c"
+  },
+  {
+    "path": "Prototype/About us/SHADECRAFT-1.png",
+    "bytes": 1430,
+    "sha256": "c62599caaa647e2004be8535667e64ffb4fcb106af4ccc1140e2650a7643f3e0"
+  },
+  {
+    "path": "Prototype/About us/SHADECRAFT.png",
+    "bytes": 2002,
+    "sha256": "f6d35f7b288717d64f96630e0cf95a0dc60a5790b2ee84a65431308698c68071"
+  },
+  {
+    "path": "Prototype/About us/SHOP All awnings Residential Commercial Motorized.png",
+    "bytes": 2895,
+    "sha256": "bfe65ec15486bb92bd1aac735cc08d0d32688e80c5a637a27af5294fe383def4"
+  },
+  {
+    "path": "Prototype/About us/Shade, made with intention..png",
+    "bytes": 7876,
+    "sha256": "2a1bab3f21b32c8533113b1a2f5f8d672b044b24041cab7c54af93aeab0d1012"
+  },
+  {
+    "path": "Prototype/About us/THE PEOPLE BEHIND SHADECRAFT.png",
+    "bytes": 2029,
+    "sha256": "f9ca0ef8fcdaceb9fc2a37c5334321816a0201d50706f74de72be52ce5e3aef2"
+  },
+  {
+    "path": "Prototype/About us/Thoughtful shade for a life well lived..png",
+    "bytes": 2261,
+    "sha256": "4f800126fa6f4f32ba42a5a666afb404ab346c38eed1f4f972dabc7cb45f2196"
+  },
+  {
+    "path": "Prototype/About us/We choose durable fabrics and dependable hardware, source responsibly where possible, and design for longevity. The result is less replacement, more enjoyment, and shade that earns its place at home..png",
+    "bytes": 15017,
+    "sha256": "d0f6042661c363a3a54e0d343b7b9954588586eebef6ca23d984281e992aae4f"
+  },
+  {
+    "path": "Prototype/About us/We design standardized premium awnings, sell directly to our customers, and pair efficient fulfillment with genuinely helpful support. Every detail is considered, from the fabric to the frame..png",
+    "bytes": 12984,
+    "sha256": "669a20d9d8f844741ca2cca8612c7c2550d4e1a35e507294b8f22e9ade364971"
+  },
+  {
+    "path": "Prototype/About us/\u00a9 2026 ShadeCraft Awnings.png",
+    "bytes": 2266,
+    "sha256": "51d79400f141146e5ea6d0eed41bdce91c2fcc499723f6fc35356a351073246f"
+  },
+  {
+    "path": "Prototype/About us/\u201cTo transform outdoor spaces through thoughtfully engineered shading solutions that combine lasting quality, everyday comfort, and timeless design.\u201d.png",
+    "bytes": 23449,
+    "sha256": "f7ef3bf996604af74b1d105d1f23071180d3ea8530a283adbcf62bd0071473f8"
+  },
+  {
+    "path": "Prototype/About us/\u2302.png",
+    "bytes": 463,
+    "sha256": "42160c7f62bae89969095080b63bee9aef2222b90821456536c6e4ed74b46357"
+  },
+  {
+    "path": "Prototype/Cart/$1,017.48.png",
+    "bytes": 1531,
+    "sha256": "3d2e593de0b5c4fbec3658f6dcc2c88d9c3fe46fb791d6c5b0768d46938b7f80"
+  },
+  {
+    "path": "Prototype/Cart/$49.99.png",
+    "bytes": 1082,
+    "sha256": "099289fd7841225d30c6506721e34f7a31eee086ba085f5456b13d4adfca07ec"
+  },
+  {
+    "path": "Prototype/Cart/$67.50.png",
+    "bytes": 1059,
+    "sha256": "0d6527ece68338e2b5fae64474bd0ee5fdac401669334650be2c476a99dcb9b0"
+  },
+  {
+    "path": "Prototype/Cart/$899.99-1.png",
+    "bytes": 1349,
+    "sha256": "1cc8467e7a60560bb21e5feafbe49d949798e8a4f936831db279763d3cb7bc68"
+  },
+  {
+    "path": "Prototype/Cart/$899.99-2.png",
+    "bytes": 1293,
+    "sha256": "3e4a90ed1b51cc09400f607aeb870063a1b19ec88d5e0154f159d11562eac3d1"
+  },
+  {
+    "path": "Prototype/Cart/$899.99.png",
+    "bytes": 1150,
+    "sha256": "f584fa9c16d75721540b4ec0e877626d92552dcd51a958556c69353c3dae4281"
+  },
+  {
+    "path": "Prototype/Cart/1 item.png",
+    "bytes": 624,
+    "sha256": "c4facbcc69f033ab80e6284191cd38644b35783c7c22c105ab026a4142927688"
+  },
+  {
+    "path": "Prototype/Cart/AWNINGS.png",
+    "bytes": 815,
+    "sha256": "c79ac4f34581063d0e98c65d384c5aaef203e163ba56bc3f98c0a3ade2c792c8"
+  },
+  {
+    "path": "Prototype/Cart/Announcement.png",
+    "bytes": 443,
+    "sha256": "a01133338b37646615abd8ebb35025e259154e10b8551f8156338897de819e6f"
+  },
+  {
+    "path": "Prototype/Cart/Cart product.png",
+    "bytes": 75837,
+    "sha256": "6a96a0eed4900df1486794e2394881224d2988bdd8d673a5f4c53c1c31729628"
+  },
+  {
+    "path": "Prototype/Cart/Complimentary shipping on orders over $1,000.png",
+    "bytes": 1764,
+    "sha256": "66a3f12194f51ed539ca543e99dc0b9a1ac050ac95f53166a20089d54612a7f5"
+  },
+  {
+    "path": "Prototype/Cart/Estimated tax.png",
+    "bytes": 1416,
+    "sha256": "6b953903fcfb00cdf0201f0dddfd5d95931a0ade9501e7ce84e02f0187d5af94"
+  },
+  {
+    "path": "Prototype/Cart/Go \u00b7 Information.png",
+    "bytes": 2234,
+    "sha256": "41298f2878c9c63037596415a4f877d69a415450bb1cc49bab5ee4a66a07e5ee"
+  },
+  {
+    "path": "Prototype/Cart/Go \u00b7 Shop.png",
+    "bytes": 2138,
+    "sha256": "a896c9d5211469ccb2085e43a7eff01eed6b788e8391e5d1b1f48038385387bd"
+  },
+  {
+    "path": "Prototype/Cart/Home/Cart.png",
+    "bytes": 1074,
+    "sha256": "9c7c04a9d1e3238043a24b35a1d3987475166a6859123d3765d0a7917d0615ec"
+  },
+  {
+    "path": "Prototype/Cart/Natural/12 ft.png",
+    "bytes": 1180,
+    "sha256": "9086ab5635cef335123c5283ea37725bd541842548ff9abd6413421c3df838b4"
+  },
+  {
+    "path": "Prototype/Cart/Nav \u00b7 About Us.png",
+    "bytes": 948,
+    "sha256": "7f579ad71b628f4bb62af6a81918d8280dc3a52e04e6f986b651c455cef4b58d"
+  },
+  {
+    "path": "Prototype/Cart/Nav \u00b7 Cart.png",
+    "bytes": 874,
+    "sha256": "cc59b13ec450949e2ff8bf92321ecd44b4aebfe70e2e13db0370ff4d626f33fd"
+  },
+  {
+    "path": "Prototype/Cart/Nav \u00b7 Contact Us.png",
+    "bytes": 1139,
+    "sha256": "15d8bf3fe192f4ff9c0ef859d001d73cda945afc14193e592e6b9ada71d1fb4d"
+  },
+  {
+    "path": "Prototype/Cart/Nav \u00b7 Home.png",
+    "bytes": 605,
+    "sha256": "710b37253b3cf2a794469ca9289ea27f3b61fbf8712a3eca9eda1a66f855b2fe"
+  },
+  {
+    "path": "Prototype/Cart/Nav \u00b7 Shop.png",
+    "bytes": 703,
+    "sha256": "951748147db21d4ca261134b93eb16fcb963ec399d912f8a82288940bb03251e"
+  },
+  {
+    "path": "Prototype/Cart/Navigation.png",
+    "bytes": 814,
+    "sha256": "49ef8afb002dc8e86b4d97010f5f4dedf5555c8037d3588dc748a42ce5561ce3"
+  },
+  {
+    "path": "Prototype/Cart/Order summary-1.png",
+    "bytes": 2609,
+    "sha256": "2924b9e6556806e51d1442ad2cc58695ddc666876d68e51642ee4dc9a6f383c7"
+  },
+  {
+    "path": "Prototype/Cart/Order summary.png",
+    "bytes": 1829,
+    "sha256": "d35b84f53585e76e9dd258dcea380299916d237f55c85e1b527ff1b77d5252f3"
+  },
+  {
+    "path": "Prototype/Cart/PRODUCT.png",
+    "bytes": 869,
+    "sha256": "f001877cc699b86d07a14cf7bf77c43e46f53899387c0a736b214b8b2faf2221"
+  },
+  {
+    "path": "Prototype/Cart/QUANTITY.png",
+    "bytes": 864,
+    "sha256": "440f76f901fd729d903167a08d7fd3157cf6c6d1ba05117ad8ab40d44dbce801"
+  },
+  {
+    "path": "Prototype/Cart/Quantity selector.png",
+    "bytes": 280,
+    "sha256": "f7bfed428925326db04ca8588eb3b89953570d1c147179c816f0849b483e89a9"
+  },
+  {
+    "path": "Prototype/Cart/Rectangle-1.png",
+    "bytes": 165,
+    "sha256": "6e407b01c839591b1d49347bd96507641a2722db8b29cbeaec4abd6f5b0af91e"
+  },
+  {
+    "path": "Prototype/Cart/Rectangle-2.png",
+    "bytes": 165,
+    "sha256": "6e407b01c839591b1d49347bd96507641a2722db8b29cbeaec4abd6f5b0af91e"
+  },
+  {
+    "path": "Prototype/Cart/Rectangle-3.png",
+    "bytes": 163,
+    "sha256": "5c0f83f84e31ef96a26ccaac0b317f2e37ce3886ea5d078ba2d9129354127633"
+  },
+  {
+    "path": "Prototype/Cart/Rectangle-4.png",
+    "bytes": 163,
+    "sha256": "5c0f83f84e31ef96a26ccaac0b317f2e37ce3886ea5d078ba2d9129354127633"
+  },
+  {
+    "path": "Prototype/Cart/Rectangle.png",
+    "bytes": 165,
+    "sha256": "6e407b01c839591b1d49347bd96507641a2722db8b29cbeaec4abd6f5b0af91e"
+  },
+  {
+    "path": "Prototype/Cart/Remove.png",
+    "bytes": 857,
+    "sha256": "ddcd7707a8cbe84d912ba14245e2296dd22bd9b4c30f77c5b3a5818c9abb6c36"
+  },
+  {
+    "path": "Prototype/Cart/Retractable Patio Awning.png",
+    "bytes": 3052,
+    "sha256": "e2a8dccf799c859fe3ed08345fff40bc42bc2ea91b14a13a3b68a82e236607d5"
+  },
+  {
+    "path": "Prototype/Cart/SHADECRAFT.png",
+    "bytes": 2002,
+    "sha256": "f6d35f7b288717d64f96630e0cf95a0dc60a5790b2ee84a65431308698c68071"
+  },
+  {
+    "path": "Prototype/Cart/Secure, simulated checkout.png",
+    "bytes": 1833,
+    "sha256": "0d65df78dc612f27552878e469cc08acf02e8179ce3ae972dde971e847454620"
+  },
+  {
+    "path": "Prototype/Cart/Shipping.png",
+    "bytes": 1072,
+    "sha256": "d8546408367ccddfb1115f16abeaba81a3df721001d2bef0f1f41cf587591c07"
+  },
+  {
+    "path": "Prototype/Cart/Subtotal.png",
+    "bytes": 1052,
+    "sha256": "698e90ab5f0616a37066870ebdae264a21f21726bfd238a48d0de0a558570f64"
+  },
+  {
+    "path": "Prototype/Cart/TOTAL.png",
+    "bytes": 627,
+    "sha256": "ce71368c13b82e7eb3b2158d24b02369667abab5393cdac28fc320abdd6ddd7e"
+  },
+  {
+    "path": "Prototype/Cart/Total.png",
+    "bytes": 726,
+    "sha256": "49bdbda9c54efdb66b080bf13209c15068fec1a86045b2088af4b95db6085289"
+  },
+  {
+    "path": "Prototype/Cart/Your cart.png",
+    "bytes": 2904,
+    "sha256": "6db41948245b3185e10f39e2d36af3bfe5a6a71bacf3c947796f94013b619832"
+  },
+  {
+    "path": "Prototype/Cart/\u2212 1 +.png",
+    "bytes": 373,
+    "sha256": "ca23cf1b3ce41588bcaae109e921b6a7348bcce201308a18d1e59586618025c1"
+  },
+  {
+    "path": "Prototype/Cart/\u2302.png",
+    "bytes": 463,
+    "sha256": "42160c7f62bae89969095080b63bee9aef2222b90821456536c6e4ed74b46357"
+  },
+  {
+    "path": "Prototype/Cart drawer/$899.99-1.png",
+    "bytes": 1559,
+    "sha256": "09a25a094d0f8d0ca9518b183708e4f6bb37e7a99d56640415e243bc6b557e7c"
+  },
+  {
+    "path": "Prototype/Cart drawer/$899.99.png",
+    "bytes": 1200,
+    "sha256": "ef5de90a074d90a86a06af402e208357784a638e9b98bf8bfb6dab58a86d956f"
+  },
+  {
+    "path": "Prototype/Cart drawer/Close drawer.png",
+    "bytes": 321,
+    "sha256": "5c2dd7836473fece0540bd702c9a3a36a2efe4c3aee92639c4ecbc6f87e48137"
+  },
+  {
+    "path": "Prototype/Cart drawer/Drawer background.png",
+    "bytes": 3535,
+    "sha256": "5c6655d4509c61c6ee72a3f30c276ff0d2be7db3fa5abb31121fa3f2a473e467"
+  },
+  {
+    "path": "Prototype/Cart drawer/Go \u00b7 Cart.png",
+    "bytes": 1447,
+    "sha256": "7af4d9f7b8eb37b005d0e170a4833391ea32229ae49e443e85dcf67bce32d324"
+  },
+  {
+    "path": "Prototype/Cart drawer/Go \u00b7 Information.png",
+    "bytes": 1423,
+    "sha256": "46df5908711212d7051fe4b72ddbcdf52d7c0bcd05081ba208e0462f7d31a277"
+  },
+  {
+    "path": "Prototype/Cart drawer/Product thumbnail.png",
+    "bytes": 30559,
+    "sha256": "dbbadc3ca2e5ec84cef135299c5c5a91d3d3f372da7139539cd6c82a280e500b"
+  },
+  {
+    "path": "Prototype/Cart drawer/Rectangle-1.png",
+    "bytes": 163,
+    "sha256": "f1f3cd21839237ef0bb81e819f3204de39070c276c44227386e25e41710ba1c8"
+  },
+  {
+    "path": "Prototype/Cart drawer/Rectangle.png",
+    "bytes": 163,
+    "sha256": "f1f3cd21839237ef0bb81e819f3204de39070c276c44227386e25e41710ba1c8"
+  },
+  {
+    "path": "Prototype/Cart drawer/Remove.png",
+    "bytes": 795,
+    "sha256": "9c0964bb5d93e119bdb1f1a995986e386392ff3a9465ac9be5831397011c4349"
+  },
+  {
+    "path": "Prototype/Cart drawer/Retractable Patio Awning.png",
+    "bytes": 2721,
+    "sha256": "3094c06aad42894d92e6b72f9dce588a79b6d9aad4a912ea855ffe74711c09d8"
+  },
+  {
+    "path": "Prototype/Cart drawer/Shipping and taxes calculated at checkout..png",
+    "bytes": 2638,
+    "sha256": "54d48285bc7e086a073686b5ae4ce0fab543d76dc7039e8caaeb83ddb7521960"
+  },
+  {
+    "path": "Prototype/Cart drawer/Subtotal.png",
+    "bytes": 1093,
+    "sha256": "e957b52dbf2a924c797a3dd64ef2401575446a33ec448024f9ff6a9d0b209c72"
+  },
+  {
+    "path": "Prototype/Cart drawer/Your cart.png",
+    "bytes": 1980,
+    "sha256": "750bbe0e04ac1c76e9ebf306e8d26054e8bb945dcde99483136eccbfb42a47e3"
+  },
+  {
+    "path": "Prototype/Cart drawer/\u2212 1 +.png",
+    "bytes": 358,
+    "sha256": "823096a579d8d1e74acd870bcf649f2b7fd15dc7705de8f878f9fa277c6c95a2"
+  },
+  {
+    "path": "Prototype/Catalog \u00b7 Empty results/Explore our collection.png",
+    "bytes": 5814,
+    "sha256": "245589b9c10c0f379579288b743eb2b57a154d50c9f556f1c5c4b5166aab2b06"
+  },
+  {
+    "path": "Prototype/Catalog \u00b7 Empty results/Go \u00b7 Shop.png",
+    "bytes": 1569,
+    "sha256": "de7b543032dbb5434628647a6d7861f7d6ecf2bb4a22e4bd17342f32e55c9c6c"
+  },
+  {
+    "path": "Prototype/Catalog \u00b7 Empty results/Home/Shop.png",
+    "bytes": 1105,
+    "sha256": "8c471c2b1fc633d85b2907c35d1e520e06cf088762651a1ac993a7851c965a11"
+  },
+  {
+    "path": "Prototype/Catalog \u00b7 Empty results/No awnings found..png",
+    "bytes": 4367,
+    "sha256": "b5c46576714402a0d0500e206830a90e4af447fd0cd104d17ea200624f79b402"
+  },
+  {
+    "path": "Prototype/Catalog \u00b7 Empty results/Search field.png",
+    "bytes": 350,
+    "sha256": "8761b62d9c265ed7ab4251a874292a146ac0965ae5509c1530f05e27c5482abf"
+  },
+  {
+    "path": "Prototype/Catalog \u00b7 Empty results/Try another search or clear your filters to see the full collection..png",
+    "bytes": 4534,
+    "sha256": "c2f2ade34dfcf61f957892cf927ebcf0c2b3f56c747ea3aace15afd527a2d0cd"
+  },
+  {
+    "path": "Prototype/Catalog \u00b7 Empty results/arched shade \u00d7.png",
+    "bytes": 1352,
+    "sha256": "a747bf0056b425e1cf2b1ec86877b18fb47ff0a741716c8fa99e48638dba278d"
+  },
+  {
+    "path": "Prototype/Catalog \u00b7 Empty results/\u2302 SHADECRAFT.png",
+    "bytes": 2093,
+    "sha256": "d516c56967da9721ed654113f5d354fcd626b48dccc6dfcb99e644e80bf8f24f"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Check back soon.png",
+    "bytes": 1541,
+    "sha256": "2865cbf7aec634a793eba2abf5d64c2e5dd5ff196a7c3ae4dcb2ed62c4778db6"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Currently unavailable.png",
+    "bytes": 2156,
+    "sha256": "f71b3c534852cd7282420def01a57a0775e8d32ed1870b3422a27d74617b179d"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Explore our collection.png",
+    "bytes": 5814,
+    "sha256": "245589b9c10c0f379579288b743eb2b57a154d50c9f556f1c5c4b5166aab2b06"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/LOADING PRODUCTS.png",
+    "bytes": 1570,
+    "sha256": "c807caea1341644c3a8172e54a179a0ad65004c5a0c74ea3a42459bbe0ddd7d2"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading image-1.png",
+    "bytes": 943,
+    "sha256": "08823d5967d9042d32673777c93bec87cec908a92cd9860f28a9f5495c124cec"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading image-2.png",
+    "bytes": 943,
+    "sha256": "08823d5967d9042d32673777c93bec87cec908a92cd9860f28a9f5495c124cec"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading image.png",
+    "bytes": 943,
+    "sha256": "08823d5967d9042d32673777c93bec87cec908a92cd9860f28a9f5495c124cec"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading price-1.png",
+    "bytes": 192,
+    "sha256": "b91a91dbf240b63f63f46345a5e8cb5344ccd9e743fa8b7831a35d09cec0edb4"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading price-2.png",
+    "bytes": 192,
+    "sha256": "b91a91dbf240b63f63f46345a5e8cb5344ccd9e743fa8b7831a35d09cec0edb4"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading price.png",
+    "bytes": 192,
+    "sha256": "b91a91dbf240b63f63f46345a5e8cb5344ccd9e743fa8b7831a35d09cec0edb4"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading title-1.png",
+    "bytes": 206,
+    "sha256": "7fce6abc2ade623cf15054002c3782c0e02000d9df66af1ad2fb35306601178c"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading title-2.png",
+    "bytes": 206,
+    "sha256": "7fce6abc2ade623cf15054002c3782c0e02000d9df66af1ad2fb35306601178c"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Loading title.png",
+    "bytes": 206,
+    "sha256": "7fce6abc2ade623cf15054002c3782c0e02000d9df66af1ad2fb35306601178c"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/UNAVAILABLE STATE.png",
+    "bytes": 1573,
+    "sha256": "335f030a42de1a2a0fb32e251bc7ad1ad764bb4368d93fb97239a3d7a52695da"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/Unavailable product.png",
+    "bytes": 791,
+    "sha256": "fe9ccc3f52e44cf7c23d33b53460a359571d0591b7b7e1badc42f60aa27ba713"
+  },
+  {
+    "path": "Prototype/Catalog.loading_and_unavailable/\u2302 SHADECRAFT.png",
+    "bytes": 2093,
+    "sha256": "d516c56967da9721ed654113f5d354fcd626b48dccc6dfcb99e644e80bf8f24f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/$1,017.48.png",
+    "bytes": 1134,
+    "sha256": "b93d60eb412fd83ccac66439f73145503b80067dd2c134eb4bbd8a089d707145"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/$49.99.png",
+    "bytes": 1082,
+    "sha256": "099289fd7841225d30c6506721e34f7a31eee086ba085f5456b13d4adfca07ec"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/$67.50.png",
+    "bytes": 1059,
+    "sha256": "0d6527ece68338e2b5fae64474bd0ee5fdac401669334650be2c476a99dcb9b0"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/$899.99-1.png",
+    "bytes": 1293,
+    "sha256": "3e4a90ed1b51cc09400f607aeb870063a1b19ec88d5e0154f159d11562eac3d1"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/$899.99.png",
+    "bytes": 1138,
+    "sha256": "9d09c2c68cd56c655037aaeede8a4e8eef3f6564a6a46c38894cfc04a7629fae"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/(555) 010-2040.png",
+    "bytes": 1689,
+    "sha256": "8de4265760eb19c7a461f54d15b4321deda3c5bc7764b474c16c33acbf92acad"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/1 Information.png",
+    "bytes": 1122,
+    "sha256": "08fc1c30297f23547df20b1dec30e201ca5caa4c5531f4cf22ed9ff9e476dfbc"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/2 Shipping.png",
+    "bytes": 1075,
+    "sha256": "c8d63e09829fce5fe8ee617f3b0e9b298a20854847dba63639b24ec616e5dab5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/3 Payment.png",
+    "bytes": 1079,
+    "sha256": "a6fe2cf51f0f5c86f6fe704d5a6ff1713a85913077cb6975b43a5264b9abed91"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/4 Review.png",
+    "bytes": 974,
+    "sha256": "d3ff0574801528c8e1f81c25571b4456bd35ce4d40fedfe1aea1df2460f99f34"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Alex.png",
+    "bytes": 693,
+    "sha256": "6ea79928368aebbcf01da4013c2c6024a23ce724603bf1c5e0bb0eb7a5bb73a2"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/CHECKOUT.png",
+    "bytes": 954,
+    "sha256": "b273c849534225e6d663bf28671ba141a3878ea10d201fb9fa9380198de02b1b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Checkout header.png",
+    "bytes": 856,
+    "sha256": "f1a10008b7e6beb45c808e313bd418132227a36fd447558f092079be1a0963b6"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Customer information.png",
+    "bytes": 4813,
+    "sha256": "44a3678f8fd726367042a5eea2ebf09c5d896b49312c8b65aafd7cff29832d7f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Email address _.png",
+    "bytes": 1261,
+    "sha256": "b867c09bca5387ee569e23e1c46bb80dc133b5819e13dacd53af83e9a81409b8"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Email address field.png",
+    "bytes": 404,
+    "sha256": "0f49f37dbd61a052b7f3809b9ab24bd1d4174dd3f48794b69438c82f8779c69e"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Estimated delivery_ 5\u20138 business days.png",
+    "bytes": 2628,
+    "sha256": "d510f0795767b515716916417bfbe20e30875e4a56156edfb3ab9d5af7c8712a"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Estimated tax.png",
+    "bytes": 1416,
+    "sha256": "6b953903fcfb00cdf0201f0dddfd5d95931a0ade9501e7ce84e02f0187d5af94"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/First name _.png",
+    "bytes": 941,
+    "sha256": "b102a63d6f32fe422a3020bd5c0444c480be373883977221f1b1ad939469d823"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/First name field.png",
+    "bytes": 339,
+    "sha256": "6f3693d7252325952b69304c98de51f611b2508a5b96f59791989c2d2356ff78"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Go \u00b7 Cart.png",
+    "bytes": 1430,
+    "sha256": "8aafcfe530c033b20b630b7ed09360995c8d80caf20d7e8f3bca1fc00307ef49"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Go \u00b7 Shipping.png",
+    "bytes": 2437,
+    "sha256": "0b4003bc9a1e29aab02fd09f7c4ded6b39e0b5dba0c40bcfa00cc93eafafef96"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Last name _.png",
+    "bytes": 926,
+    "sha256": "48fcbb29991f8a2efaf8917116eb73fd8b0f856d70b41a2ecd0777877920c283"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Last name field.png",
+    "bytes": 339,
+    "sha256": "6f3693d7252325952b69304c98de51f611b2508a5b96f59791989c2d2356ff78"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Let\u2019s start with your contact details..png",
+    "bytes": 2903,
+    "sha256": "4ce8b532e5ac7f06ac6b6089fb3073c507789928ad0f8142a0105e1dce4a89a9"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Morgan.png",
+    "bytes": 921,
+    "sha256": "961b32ed757bbb75b3f609fb74f0c299faa4ba6a8b27b4b163bce62436190105"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Order product.png",
+    "bytes": 23597,
+    "sha256": "29fa424520fc9928bbcf6dfe658f35993f827ce630b68b9e8e1d1edf3e3c91e5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Persistent order summary.png",
+    "bytes": 2624,
+    "sha256": "0236c702d61c8856ee6bffedcda9bef0214d0428c11b5504d932b3f3cbf53344"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Phone number _.png",
+    "bytes": 1165,
+    "sha256": "bad058d87db1cddfd5a36aa278aac9bb2457450f174a27c0a7c37c68089c6b6f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Phone number field.png",
+    "bytes": 404,
+    "sha256": "0f49f37dbd61a052b7f3809b9ab24bd1d4174dd3f48794b69438c82f8779c69e"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Qty 1 \u00b7 Natural.png",
+    "bytes": 1246,
+    "sha256": "dc6765a8f98538207cf92651e408e29b59765db7a93d5f4123bc67b010f46769"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Rectangle-1.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Rectangle-2.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Rectangle-3.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Rectangle-4.png",
+    "bytes": 163,
+    "sha256": "6956950b44ebb77d9d5c130a9740c4f0aa94036bdabaf6de10d1cb162907305b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Rectangle.png",
+    "bytes": 167,
+    "sha256": "cc3f4c9e91ad5dd585200d99211549513617adb3a444a61afe8fde383b4750c2"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Retractable Patio Awning.png",
+    "bytes": 2483,
+    "sha256": "7dc1687010d32c0177b03057a838101f4569993d3cacfa7178a356a3e70d5cba"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Shipping.png",
+    "bytes": 1072,
+    "sha256": "d8546408367ccddfb1115f16abeaba81a3df721001d2bef0f1f41cf587591c07"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Subtotal.png",
+    "bytes": 1052,
+    "sha256": "698e90ab5f0616a37066870ebdae264a21f21726bfd238a48d0de0a558570f64"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Total.png",
+    "bytes": 655,
+    "sha256": "d78ccdaeef61eee0f399d8aacbb730215bf8ea769b58198989e672920d1c90a4"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/Your order.png",
+    "bytes": 1823,
+    "sha256": "1035256799a0cd1bc92010658dfc50a4507b7a00e81274583a876e00c537ea17"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/alex.morgan@example.com.png",
+    "bytes": 2439,
+    "sha256": "92f9ef7ac55ce3e6e859127e815db3f12d3817eae6ebe997f029ce0e89652831"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Information/\u2302 SHADECRAFT.png",
+    "bytes": 2091,
+    "sha256": "3287217834bae1fd2996b143a5c5a479c0168cb009fc59e9d7dcdb19a27c6528"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/$1,017.48.png",
+    "bytes": 1130,
+    "sha256": "0f3da6b74921f95ca43b4eca6483bcdf9e4ee051435ff3d00673e861a9a3427f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/$49.99.png",
+    "bytes": 1082,
+    "sha256": "099289fd7841225d30c6506721e34f7a31eee086ba085f5456b13d4adfca07ec"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/$67.50.png",
+    "bytes": 1059,
+    "sha256": "0d6527ece68338e2b5fae64474bd0ee5fdac401669334650be2c476a99dcb9b0"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/$899.99-1.png",
+    "bytes": 1293,
+    "sha256": "3e4a90ed1b51cc09400f607aeb870063a1b19ec88d5e0154f159d11562eac3d1"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/$899.99.png",
+    "bytes": 1137,
+    "sha256": "e0f09ec8a7364cb86f0a6ee0a1c913af7c9b5afc3f30745197853195f2d0de5f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/1 Information.png",
+    "bytes": 989,
+    "sha256": "74816cde5ae3c48f0c7f25e2e32b9283c0b9ab2e3b1faa274b4fa0f4de8ee8b5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/2 Shipping.png",
+    "bytes": 1075,
+    "sha256": "c8d63e09829fce5fe8ee617f3b0e9b298a20854847dba63639b24ec616e5dab5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/3 Payment.png",
+    "bytes": 1176,
+    "sha256": "d5004eb43d17711cd72e5c4de54e817e7a46bf7671b49a8f1a34d67f84460d48"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/4 Review.png",
+    "bytes": 971,
+    "sha256": "f2189f52cd7c5b70a4690a0bfe017f595f2ebf05af629dd86e1326adbad92ca9"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Alex Morgan.png",
+    "bytes": 1399,
+    "sha256": "071474a93aa082c62127ef4240309eb777258b06c0a1fd1bc61f13a083e04d36"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/CHECKOUT.png",
+    "bytes": 954,
+    "sha256": "b273c849534225e6d663bf28671ba141a3878ea10d201fb9fa9380198de02b1b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Cardholder name _.png",
+    "bytes": 1407,
+    "sha256": "c227ccedeac32ac699f8d09dc20ce173a97ae18676681eac365ca9070c734a8a"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Cardholder name field.png",
+    "bytes": 404,
+    "sha256": "0f49f37dbd61a052b7f3809b9ab24bd1d4174dd3f48794b69438c82f8779c69e"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Checkout header.png",
+    "bytes": 856,
+    "sha256": "f1a10008b7e6beb45c808e313bd418132227a36fd447558f092079be1a0963b6"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Demo checkout \u2014 no real payment will be processed..png",
+    "bytes": 3872,
+    "sha256": "392d11ca4165e59263d156e4192553567b50162bea716a9c4db0da4cab9939a0"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Demo notice.png",
+    "bytes": 434,
+    "sha256": "921c60595e427311d411a4617eae1c12f598a1db1adebc7d0391a21c73dfbb7d"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Estimated delivery_ 5\u20138 business days.png",
+    "bytes": 2628,
+    "sha256": "d510f0795767b515716916417bfbe20e30875e4a56156edfb3ab9d5af7c8712a"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Estimated tax.png",
+    "bytes": 1416,
+    "sha256": "6b953903fcfb00cdf0201f0dddfd5d95931a0ade9501e7ce84e02f0187d5af94"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Go \u00b7 Cart.png",
+    "bytes": 1430,
+    "sha256": "8aafcfe530c033b20b630b7ed09360995c8d80caf20d7e8f3bca1fc00307ef49"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Go \u00b7 Review.png",
+    "bytes": 2005,
+    "sha256": "3b3d4b284c87526b64be90a73203daaceade4a953bbdf296e885b6d319abd8f1"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Order product.png",
+    "bytes": 23597,
+    "sha256": "29fa424520fc9928bbcf6dfe658f35993f827ce630b68b9e8e1d1edf3e3c91e5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Payment method-1.png",
+    "bytes": 422,
+    "sha256": "3669bd41ec5f005fa40eb97ded8e4beac5979f2bb55909760d257e1b12be440a"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Payment method-2.png",
+    "bytes": 422,
+    "sha256": "3669bd41ec5f005fa40eb97ded8e4beac5979f2bb55909760d257e1b12be440a"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Payment method.png",
+    "bytes": 422,
+    "sha256": "3669bd41ec5f005fa40eb97ded8e4beac5979f2bb55909760d257e1b12be440a"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Payment.png",
+    "bytes": 2657,
+    "sha256": "f5f1dcf04a4a90032c0d968e3cfe68cceaf2860afcdcbe53b00d9be8a3973c0d"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Persistent order summary.png",
+    "bytes": 2624,
+    "sha256": "0236c702d61c8856ee6bffedcda9bef0214d0428c11b5504d932b3f3cbf53344"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Qty 1 \u00b7 Natural.png",
+    "bytes": 1246,
+    "sha256": "dc6765a8f98538207cf92651e408e29b59765db7a93d5f4123bc67b010f46769"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Rectangle-1.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Rectangle-2.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Rectangle-3.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Rectangle-4.png",
+    "bytes": 163,
+    "sha256": "6956950b44ebb77d9d5c130a9740c4f0aa94036bdabaf6de10d1cb162907305b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Rectangle.png",
+    "bytes": 167,
+    "sha256": "cc3f4c9e91ad5dd585200d99211549513617adb3a444a61afe8fde383b4750c2"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Retractable Patio Awning.png",
+    "bytes": 2483,
+    "sha256": "121f121a95dd22a84f23bbeccf46881bc2aa754a353aaac8ec7d856c9042c2a5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Select a fictional payment method..png",
+    "bytes": 3098,
+    "sha256": "9a2c27ec6ef69e0a0c8244c880ac58f143a649f2b1056f4636f97c09ae51b719"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Shipping.png",
+    "bytes": 1072,
+    "sha256": "d8546408367ccddfb1115f16abeaba81a3df721001d2bef0f1f41cf587591c07"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Subtotal.png",
+    "bytes": 1053,
+    "sha256": "07c71dfbc605ccdcd92c055a0feef66bc89a0fe9019a9642a74324be0dbfbdfc"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Total.png",
+    "bytes": 655,
+    "sha256": "d78ccdaeef61eee0f399d8aacbb730215bf8ea769b58198989e672920d1c90a4"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/Your order.png",
+    "bytes": 1823,
+    "sha256": "1035256799a0cd1bc92010658dfc50a4507b7a00e81274583a876e00c537ea17"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/\u2302 SHADECRAFT.png",
+    "bytes": 2093,
+    "sha256": "d516c56967da9721ed654113f5d354fcd626b48dccc6dfcb99e644e80bf8f24f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/\u25c9 Demo Visa ending in 4242.png",
+    "bytes": 2459,
+    "sha256": "83a02a62274a3a58f88df94545ec9f94b6c2a2697fa235d648c6f78f1789cac2"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/\u25cb Demo Discover ending in 1111.png",
+    "bytes": 2411,
+    "sha256": "6529f4b1e87b12a127b450a9b570cab624e0d0b038eba438dafeecb2fd8de124"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Payment/\u25cb Demo Mastercard ending in 5555.png",
+    "bytes": 2918,
+    "sha256": "3ba81a2919ef14ca27ea5dfa5e629ef0edc37439f773b0b3942dd5563dcc6229"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/$1,017.48.png",
+    "bytes": 1130,
+    "sha256": "0f3da6b74921f95ca43b4eca6483bcdf9e4ee051435ff3d00673e861a9a3427f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/$49.99.png",
+    "bytes": 1082,
+    "sha256": "099289fd7841225d30c6506721e34f7a31eee086ba085f5456b13d4adfca07ec"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/$67.50.png",
+    "bytes": 1059,
+    "sha256": "0d6527ece68338e2b5fae64474bd0ee5fdac401669334650be2c476a99dcb9b0"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/$899.99-1.png",
+    "bytes": 1293,
+    "sha256": "3e4a90ed1b51cc09400f607aeb870063a1b19ec88d5e0154f159d11562eac3d1"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/$899.99.png",
+    "bytes": 1137,
+    "sha256": "e0f09ec8a7364cb86f0a6ee0a1c913af7c9b5afc3f30745197853195f2d0de5f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/1 Information.png",
+    "bytes": 989,
+    "sha256": "74816cde5ae3c48f0c7f25e2e32b9283c0b9ab2e3b1faa274b4fa0f4de8ee8b5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/2 Shipping.png",
+    "bytes": 1075,
+    "sha256": "c8d63e09829fce5fe8ee617f3b0e9b298a20854847dba63639b24ec616e5dab5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/3 Payment.png",
+    "bytes": 1077,
+    "sha256": "ca5ee1c4319e35874616dc1977ab5b99d782b3768d906ff704c90e08af7a3c3c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/4 Review.png",
+    "bytes": 1074,
+    "sha256": "ac31f838479d037c2c3ba7bec10830cb6831355f8249d945784a0de1fee16fc4"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Alex Morgan 120 Garden Lane Portland, OR 97205.png",
+    "bytes": 4550,
+    "sha256": "a00b5205c848e78949641b0874906c6bc6ece81403e67223cf33781eb31127d4"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Alex Morgan \u00b7 alex.morgan@example.com (555) 010-2040.png",
+    "bytes": 5114,
+    "sha256": "ea67d6535778fabd7626b1f49e17a582771e2accad4dccb8e37c20e7e457167b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/CHECKOUT.png",
+    "bytes": 954,
+    "sha256": "b273c849534225e6d663bf28671ba141a3878ea10d201fb9fa9380198de02b1b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/CONTACT INFORMATION.png",
+    "bytes": 1689,
+    "sha256": "9117f6ed3e819ea9baf65a8fa59015bc47fc2223b70977273226aabbb487de4f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Checkout header.png",
+    "bytes": 856,
+    "sha256": "f1a10008b7e6beb45c808e313bd418132227a36fd447558f092079be1a0963b6"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Demo Visa ending in 4242.png",
+    "bytes": 2501,
+    "sha256": "0145561e39ca731ae11b0c534e18fc16e9248bb1108bbe6603deb63b866ee33c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Demo order only. No real payment will be processed..png",
+    "bytes": 3136,
+    "sha256": "7606ba22d9c48f3308f0d39268b0e8f17889998870f315f54f5d008fb4db0590"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Estimated delivery_ 5\u20138 business days.png",
+    "bytes": 2628,
+    "sha256": "d510f0795767b515716916417bfbe20e30875e4a56156edfb3ab9d5af7c8712a"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Estimated tax.png",
+    "bytes": 1416,
+    "sha256": "6b953903fcfb00cdf0201f0dddfd5d95931a0ade9501e7ce84e02f0187d5af94"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Go \u00b7 Cart.png",
+    "bytes": 1430,
+    "sha256": "8aafcfe530c033b20b630b7ed09360995c8d80caf20d7e8f3bca1fc00307ef49"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Go \u00b7 Confirmation.png",
+    "bytes": 1749,
+    "sha256": "829e8d91da265af37d1e3b6a35538b1c2a3625aa093b8ef99f5026fbfcf0c64e"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Go \u00b7 Information.png",
+    "bytes": 558,
+    "sha256": "59a2ca42a8890f0c0c33779747caf9134f88fb290464b0d5f63daf6bb2e2509f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Go \u00b7 Payment.png",
+    "bytes": 558,
+    "sha256": "59a2ca42a8890f0c0c33779747caf9134f88fb290464b0d5f63daf6bb2e2509f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Go \u00b7 Shipping.png",
+    "bytes": 558,
+    "sha256": "59a2ca42a8890f0c0c33779747caf9134f88fb290464b0d5f63daf6bb2e2509f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Order product.png",
+    "bytes": 23597,
+    "sha256": "29fa424520fc9928bbcf6dfe658f35993f827ce630b68b9e8e1d1edf3e3c91e5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/PAYMENT METHOD.png",
+    "bytes": 1372,
+    "sha256": "c174a8fe6f80deebefa466f0480fb41af2119eaebb59af12d16b4b86bb3a6c57"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Persistent order summary.png",
+    "bytes": 2624,
+    "sha256": "0236c702d61c8856ee6bffedcda9bef0214d0428c11b5504d932b3f3cbf53344"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Please check your details before placing your order..png",
+    "bytes": 4065,
+    "sha256": "6571a726d546c87883391c4adc1836c01ecb7273d657d49f69cc87bb753424c6"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Preview insufficient-stock scenario.png",
+    "bytes": 2511,
+    "sha256": "6f3854bef11f281b9d9a2443871cf915eafe8522b22f5b2658d7d40ac437c517"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Qty 1 \u00b7 Natural.png",
+    "bytes": 1246,
+    "sha256": "dc6765a8f98538207cf92651e408e29b59765db7a93d5f4123bc67b010f46769"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Rectangle-1.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Rectangle-2.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Rectangle-3.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Rectangle-4.png",
+    "bytes": 164,
+    "sha256": "5ae70d22cb2a7794897bf74cd183857980d8f9ce6df963ba71326cc5853b931e"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Rectangle-5.png",
+    "bytes": 164,
+    "sha256": "5ae70d22cb2a7794897bf74cd183857980d8f9ce6df963ba71326cc5853b931e"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Rectangle-6.png",
+    "bytes": 163,
+    "sha256": "6956950b44ebb77d9d5c130a9740c4f0aa94036bdabaf6de10d1cb162907305b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Rectangle.png",
+    "bytes": 167,
+    "sha256": "cc3f4c9e91ad5dd585200d99211549513617adb3a444a61afe8fde383b4750c2"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Retractable Patio Awning.png",
+    "bytes": 2483,
+    "sha256": "121f121a95dd22a84f23bbeccf46881bc2aa754a353aaac8ec7d856c9042c2a5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Review your order.png",
+    "bytes": 4705,
+    "sha256": "72be3c561e1bf621dffff85e1099148e6aeb74015badd501de3f111d37f08d51"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/SHIPPING ADDRESS.png",
+    "bytes": 1560,
+    "sha256": "59f19af33961f100b22ce1b95c85c42b36f22214fd8c1885860f313feead6481"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Shipping.png",
+    "bytes": 1072,
+    "sha256": "d8546408367ccddfb1115f16abeaba81a3df721001d2bef0f1f41cf587591c07"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Subtotal.png",
+    "bytes": 1053,
+    "sha256": "07c71dfbc605ccdcd92c055a0feef66bc89a0fe9019a9642a74324be0dbfbdfc"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Total.png",
+    "bytes": 655,
+    "sha256": "d78ccdaeef61eee0f399d8aacbb730215bf8ea769b58198989e672920d1c90a4"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/Your order.png",
+    "bytes": 1823,
+    "sha256": "1035256799a0cd1bc92010658dfc50a4507b7a00e81274583a876e00c537ea17"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Review/\u2302 SHADECRAFT.png",
+    "bytes": 2093,
+    "sha256": "d516c56967da9721ed654113f5d354fcd626b48dccc6dfcb99e644e80bf8f24f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/$1,017.48.png",
+    "bytes": 1130,
+    "sha256": "0f3da6b74921f95ca43b4eca6483bcdf9e4ee051435ff3d00673e861a9a3427f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/$49.99.png",
+    "bytes": 1082,
+    "sha256": "099289fd7841225d30c6506721e34f7a31eee086ba085f5456b13d4adfca07ec"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/$67.50.png",
+    "bytes": 1059,
+    "sha256": "0d6527ece68338e2b5fae64474bd0ee5fdac401669334650be2c476a99dcb9b0"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/$899.99-1.png",
+    "bytes": 1293,
+    "sha256": "3e4a90ed1b51cc09400f607aeb870063a1b19ec88d5e0154f159d11562eac3d1"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/$899.99.png",
+    "bytes": 1137,
+    "sha256": "e0f09ec8a7364cb86f0a6ee0a1c913af7c9b5afc3f30745197853195f2d0de5f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/1 Information.png",
+    "bytes": 989,
+    "sha256": "74816cde5ae3c48f0c7f25e2e32b9283c0b9ab2e3b1faa274b4fa0f4de8ee8b5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/120 Garden Lane.png",
+    "bytes": 1619,
+    "sha256": "d32607e72516a89c88667b87a9c4a07e924d89cb4a690a94aff6fbf39e31a6e2"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/2 Shipping.png",
+    "bytes": 1204,
+    "sha256": "7cd4ea20e0e0e83018bdd47dbe5b6eb7a1b13e8d601033651a80d45540921a79"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/3 Payment.png",
+    "bytes": 1079,
+    "sha256": "a6fe2cf51f0f5c86f6fe704d5a6ff1713a85913077cb6975b43a5264b9abed91"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/4 Review.png",
+    "bytes": 976,
+    "sha256": "d463de453b8db16ea2c79cc9f4e5dd7f4ff5d13462afde5f2fb8d8b26b3c41f7"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/97205.png",
+    "bytes": 905,
+    "sha256": "32d1ac2d57cd21d4dba9fc021d188017e9f37921a8228842a49b6da9a7c53b48"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Apartment or suite (optional) field.png",
+    "bytes": 404,
+    "sha256": "0f49f37dbd61a052b7f3809b9ab24bd1d4174dd3f48794b69438c82f8779c69e"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Apartment or suite (optional).png",
+    "bytes": 1978,
+    "sha256": "61ce9a3310434ac28b71e4a1774176674ab6217254c0bf00dd8e6b2c47ea988b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/CHECKOUT.png",
+    "bytes": 954,
+    "sha256": "b273c849534225e6d663bf28671ba141a3878ea10d201fb9fa9380198de02b1b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Checkout header.png",
+    "bytes": 856,
+    "sha256": "f1a10008b7e6beb45c808e313bd418132227a36fd447558f092079be1a0963b6"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/City _.png",
+    "bytes": 680,
+    "sha256": "eae5cd6ce6f9caeb5d53a6538a78eb5b6c1f50c569b3a5528de597f2f5a634b0"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/City field.png",
+    "bytes": 339,
+    "sha256": "6f3693d7252325952b69304c98de51f611b2508a5b96f59791989c2d2356ff78"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Country _.png",
+    "bytes": 904,
+    "sha256": "fe749997d9e295ba39f5684d12d5c137a8fabb21ae1f9d8ade2df8c8c8d5ce17"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Country field.png",
+    "bytes": 339,
+    "sha256": "6f3693d7252325952b69304c98de51f611b2508a5b96f59791989c2d2356ff78"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Estimated delivery_ 5\u20138 business days.png",
+    "bytes": 2628,
+    "sha256": "d510f0795767b515716916417bfbe20e30875e4a56156edfb3ab9d5af7c8712a"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Estimated tax.png",
+    "bytes": 1416,
+    "sha256": "6b953903fcfb00cdf0201f0dddfd5d95931a0ade9501e7ce84e02f0187d5af94"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Go \u00b7 Cart.png",
+    "bytes": 1430,
+    "sha256": "8aafcfe530c033b20b630b7ed09360995c8d80caf20d7e8f3bca1fc00307ef49"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Go \u00b7 Payment.png",
+    "bytes": 2425,
+    "sha256": "928fa6de771e42424e18b13b0e004a8623b22135c2e6a774feb6e744322f4627"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Order product.png",
+    "bytes": 23597,
+    "sha256": "29fa424520fc9928bbcf6dfe658f35993f827ce630b68b9e8e1d1edf3e3c91e5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Oregon \u2304.png",
+    "bytes": 1086,
+    "sha256": "80b82061ab300128b2a90bca92fa21e0a34c01efaf02fc9f7171372dfc011304"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Persistent order summary.png",
+    "bytes": 2624,
+    "sha256": "0236c702d61c8856ee6bffedcda9bef0214d0428c11b5504d932b3f3cbf53344"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Portland.png",
+    "bytes": 940,
+    "sha256": "707ab6f4e2515e9759b471d004c9998c2bcfe0b5c3a06931392f2c984730d8d0"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Qty 1 \u00b7 Natural.png",
+    "bytes": 1246,
+    "sha256": "dc6765a8f98538207cf92651e408e29b59765db7a93d5f4123bc67b010f46769"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Rectangle-1.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Rectangle-2.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Rectangle-3.png",
+    "bytes": 160,
+    "sha256": "0e4d9d6ee17f3132f3e7fa5397c00aac7d6cf54fc0a4f4deba7499e81230cc6c"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Rectangle-4.png",
+    "bytes": 163,
+    "sha256": "6956950b44ebb77d9d5c130a9740c4f0aa94036bdabaf6de10d1cb162907305b"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Rectangle.png",
+    "bytes": 167,
+    "sha256": "cc3f4c9e91ad5dd585200d99211549513617adb3a444a61afe8fde383b4750c2"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Retractable Patio Awning.png",
+    "bytes": 2483,
+    "sha256": "121f121a95dd22a84f23bbeccf46881bc2aa754a353aaac8ec7d856c9042c2a5"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Shipping information.png",
+    "bytes": 4993,
+    "sha256": "dc3d4a4f85d7f7f65a4a97ada530b7c2e170537a70e532ac50165e913e56a103"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Shipping.png",
+    "bytes": 1072,
+    "sha256": "d8546408367ccddfb1115f16abeaba81a3df721001d2bef0f1f41cf587591c07"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Standard shipping \u00b7 $49.99.png",
+    "bytes": 2901,
+    "sha256": "ba0d4e0659460f1cb2d67dba35473401da85a236b50b5f032a33bce00f8d2d24"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/State _.png",
+    "bytes": 791,
+    "sha256": "3336f27bccdb89b79c17831059d14ddadb9aba7feaceb708fdcf212dd8dbf455"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/State field.png",
+    "bytes": 339,
+    "sha256": "6f3693d7252325952b69304c98de51f611b2508a5b96f59791989c2d2356ff78"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Street address _.png",
+    "bytes": 1253,
+    "sha256": "7d30ab809d62daaae759462fe3ca151463cc3f84b49d5e614ec0ae5dc4ebaa92"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Street address field.png",
+    "bytes": 404,
+    "sha256": "0f49f37dbd61a052b7f3809b9ab24bd1d4174dd3f48794b69438c82f8779c69e"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Subtotal.png",
+    "bytes": 1053,
+    "sha256": "07c71dfbc605ccdcd92c055a0feef66bc89a0fe9019a9642a74324be0dbfbdfc"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Text.png",
+    "bytes": 149,
+    "sha256": "9f03d91be755ba932655fb060976a28b583fffd377bda0bca38f5f91423fea91"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Total.png",
+    "bytes": 655,
+    "sha256": "d78ccdaeef61eee0f399d8aacbb730215bf8ea769b58198989e672920d1c90a4"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/United States.png",
+    "bytes": 1444,
+    "sha256": "9eb1d34859dc1f1b0b8f3c8d84bef6d43a1152fe6fa208f2545bca93c0e27686"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Where should we send your order_.png",
+    "bytes": 2827,
+    "sha256": "aea6979de9919fdabcdd48bc526077c74a31ebf964d159babbb870dfc4bc430f"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/Your order.png",
+    "bytes": 1823,
+    "sha256": "1035256799a0cd1bc92010658dfc50a4507b7a00e81274583a876e00c537ea17"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/ZIP code _.png",
+    "bytes": 893,
+    "sha256": "21408dc13ec5284e375933f477d6bf45f196839a4df36fdfb177c03608f6df73"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/ZIP code field.png",
+    "bytes": 339,
+    "sha256": "6f3693d7252325952b69304c98de51f611b2508a5b96f59791989c2d2356ff78"
+  },
+  {
+    "path": "Prototype/Checkout \u00b7 Shipping/\u2302 SHADECRAFT.png",
+    "bytes": 2091,
+    "sha256": "3287217834bae1fd2996b143a5c5a479c0168cb009fc59e9d7dcdb19a27c6528"
+  },
+  {
+    "path": "Prototype/Contact success/Go \u00b7 Home.png",
+    "bytes": 1522,
+    "sha256": "84f7a3e086682cf5945260b8eb0aa57f0c744df49341aa34880031892e797d66"
+  },
+  {
+    "path": "Prototype/Contact success/Message received..png",
+    "bytes": 5998,
+    "sha256": "78c951225c488d8750b4e8023ee76eaf8a3d23e80ae52af237962f08abe1730d"
+  },
+  {
+    "path": "Prototype/Contact success/Rectangle.png",
+    "bytes": 167,
+    "sha256": "cc3f4c9e91ad5dd585200d99211549513617adb3a444a61afe8fde383b4750c2"
+  },
+  {
+    "path": "Prototype/Contact success/Thank you for reaching out. Our team will be in touch within one business day..png",
+    "bytes": 5740,
+    "sha256": "15145686f70033f0f6f0ba23afbd7445e684b08b94c90512cc8608a0d3533af2"
+  },
+  {
+    "path": "Prototype/Contact success/\u2302 SHADECRAFT.png",
+    "bytes": 2093,
+    "sha256": "d516c56967da9721ed654113f5d354fcd626b48dccc6dfcb99e644e80bf8f24f"
+  },
+  {
+    "path": "Prototype/Contact success/\u2713.png",
+    "bytes": 463,
+    "sha256": "1d15785ae634fce2b0657fb8353ce936d8cb7703b5c20a70b30f49c0dfc66504"
+  },
+  {
+    "path": "Prototype/Contact us/(800) 555-0142 support@shadecraft.example.png",
+    "bytes": 4519,
+    "sha256": "a8be365f193ba19a2ffbd70125b9500e2468b194e6e4b1ac14b5196e7551899b"
+  },
+  {
+    "path": "Prototype/Contact us/+-1.png",
+    "bytes": 268,
+    "sha256": "d104fbd934d5fbf0ab746c8aa7687835f015be8dba717364d2450a2220caf0fe"
+  },
+  {
+    "path": "Prototype/Contact us/+.png",
+    "bytes": 268,
+    "sha256": "d104fbd934d5fbf0ab746c8aa7687835f015be8dba717364d2450a2220caf0fe"
+  },
+  {
+    "path": "Prototype/Contact us/AWNINGS.png",
+    "bytes": 815,
+    "sha256": "c79ac4f34581063d0e98c65d384c5aaef203e163ba56bc3f98c0a3ade2c792c8"
+  },
+  {
+    "path": "Prototype/Contact us/Announcement.png",
+    "bytes": 443,
+    "sha256": "a01133338b37646615abd8ebb35025e259154e10b8551f8156338897de819e6f"
+  },
+  {
+    "path": "Prototype/Contact us/BUSINESS HOURS.png",
+    "bytes": 1348,
+    "sha256": "383b5a8db9ef60121b625178fd0c11bf2a6e4acab0aab33ad67f8508a8e755be"
+  },
+  {
+    "path": "Prototype/Contact us/COMPANY About us Contact us Shipping & returns Warranty.png",
+    "bytes": 3291,
+    "sha256": "54b836f100fb9b5f053265a0c50e36e066be7ab7d88353f2494dcf99b8b94c50"
+  },
+  {
+    "path": "Prototype/Contact us/CUSTOMER CARE.png",
+    "bytes": 1402,
+    "sha256": "759bcfd836ec0e8d9244049e54856b884dcaab456c7a8f7b35ac0fdb0a4f0bd3"
+  },
+  {
+    "path": "Prototype/Contact us/CUSTOMER SERVICE.png",
+    "bytes": 1689,
+    "sha256": "0ad396af1ea77f28c5014c0f3a189212cfc9ea3147bd93a3be468c08f95ed02e"
+  },
+  {
+    "path": "Prototype/Contact us/Complimentary shipping on orders over $1,000.png",
+    "bytes": 1764,
+    "sha256": "66a3f12194f51ed539ca543e99dc0b9a1ac050ac95f53166a20089d54612a7f5"
+  },
+  {
+    "path": "Prototype/Contact us/Contact details.png",
+    "bytes": 1854,
+    "sha256": "1a0beefb54cf6b0a57b194674de124818fe9d9aa7c319ef31929210cceeb04e9"
+  },
+  {
+    "path": "Prototype/Contact us/Designed for comfort. Built for the outdoors..png",
+    "bytes": 3576,
+    "sha256": "7d0545fec0685b88654aee0c14e4cfe18047e312a9c0cb8cfd2a520bfda47f1e"
+  },
+  {
+    "path": "Prototype/Contact us/Email address _ field.png",
+    "bytes": 339,
+    "sha256": "6f3693d7252325952b69304c98de51f611b2508a5b96f59791989c2d2356ff78"
+  },
+  {
+    "path": "Prototype/Contact us/Email address _.png",
+    "bytes": 1261,
+    "sha256": "b867c09bca5387ee569e23e1c46bb80dc133b5819e13dacd53af83e9a81409b8"
+  },
+  {
+    "path": "Prototype/Contact us/Footer.png",
+    "bytes": 2412,
+    "sha256": "31e80e397e4985820227f5b7e40002c2b5675b0d3414c242ff2d015a68881ec2"
+  },
+  {
+    "path": "Prototype/Contact us/Frequently asked questions.png",
+    "bytes": 5763,
+    "sha256": "530f0d1666cf2699835109b367440a87ed21cbf61b6748ef872b383fc17694f6"
+  },
+  {
+    "path": "Prototype/Contact us/Full name _ field.png",
+    "bytes": 339,
+    "sha256": "6f3693d7252325952b69304c98de51f611b2508a5b96f59791989c2d2356ff78"
+  },
+  {
+    "path": "Prototype/Contact us/Full name _.png",
+    "bytes": 792,
+    "sha256": "06ec9ef648071aa4b7d5cb2acd0ad2d90a39f475e6567cbbde5c68a6755267f0"
+  },
+  {
+    "path": "Prototype/Contact us/GET IN TOUCH support@shadecraft.example (800) 555-0142 Mon\u2013Fri, 9am\u20135pm ET.png",
+    "bytes": 4302,
+    "sha256": "9314ab8765982ee57a7add11452a1296edaff88e7f71f2346cf786debb982ab8"
+  },
+  {
+    "path": "Prototype/Contact us/Go \u00b7 Contact success.png",
+    "bytes": 1944,
+    "sha256": "27950622f7f2385d1eb8d411537138e834d92fb35e1b403b3cf0ed78dcb8b6f4"
+  },
+  {
+    "path": "Prototype/Contact us/Here for you.png",
+    "bytes": 2245,
+    "sha256": "984cc7246ca72524d72d73409a2c1e46fb136ceaa694f740a03a7ce90d82f4cb"
+  },
+  {
+    "path": "Prototype/Contact us/How can we help_.png",
+    "bytes": 5662,
+    "sha256": "8b9623450e6de84e9db88e0a558c0e259e657346ac1cf06979116069fb578b14"
+  },
+  {
+    "path": "Prototype/Contact us/How long does shipping take_.png",
+    "bytes": 3115,
+    "sha256": "e0b1e58fe09738f13d3f35049f1dd209a9fd56287daf5a954a467d78281df607"
+  },
+  {
+    "path": "Prototype/Contact us/Message _ field.png",
+    "bytes": 783,
+    "sha256": "3a22d06adefeb05555c264ce037870b34a13c051789643842d4030ce18ba44bf"
+  },
+  {
+    "path": "Prototype/Contact us/Message _.png",
+    "bytes": 1045,
+    "sha256": "3d2a8fffdb7566005bdb160fc4ba4cc722cb7c99e81e25bec816f715f126f4d5"
+  },
+  {
+    "path": "Prototype/Contact us/Monday\u2013Friday, 9am\u20135pm ET.png",
+    "bytes": 2560,
+    "sha256": "055c45a414534fafdb9c835b9b64efb26fc11d5a12de94eb77167fa149a0cc9a"
+  },
+  {
+    "path": "Prototype/Contact us/Most orders arrive within 5\u20138 business days..png",
+    "bytes": 3403,
+    "sha256": "4505a27306c4c09607b993d3435971b991d631ab00e8480a4007bb0c036a76b3"
+  },
+  {
+    "path": "Prototype/Contact us/Nav \u00b7 About Us.png",
+    "bytes": 950,
+    "sha256": "ec44800d08df5efe942dc2c0abe5dc6089a975878a9c7b34cd48dcedaed512dd"
+  },
+  {
+    "path": "Prototype/Contact us/Nav \u00b7 Cart.png",
+    "bytes": 951,
+    "sha256": "1f5e18259ea93e7514ed4e730d1a6fa8b5cbf2d619ff6d7f75ede335c5995c79"
+  },
+  {
+    "path": "Prototype/Contact us/Nav \u00b7 Contact Us.png",
+    "bytes": 1194,
+    "sha256": "3037455f403569857b6c99b43be4bc79f27e919214dcaa2d68ebeefe50915bbe"
+  },
+  {
+    "path": "Prototype/Contact us/Nav \u00b7 Home.png",
+    "bytes": 608,
+    "sha256": "336af4b16790568df1fa62cec7c25fef649fbbc43ebce2e2c16713d5a4f664ca"
+  },
+  {
+    "path": "Prototype/Contact us/Nav \u00b7 Shop.png",
+    "bytes": 703,
+    "sha256": "951748147db21d4ca261134b93eb16fcb963ec399d912f8a82288940bb03251e"
+  },
+  {
+    "path": "Prototype/Contact us/Navigation.png",
+    "bytes": 814,
+    "sha256": "49ef8afb002dc8e86b4d97010f5f4dedf5555c8037d3588dc748a42ce5561ce3"
+  },
+  {
+    "path": "Prototype/Contact us/Order number (optional) field.png",
+    "bytes": 404,
+    "sha256": "0f49f37dbd61a052b7f3809b9ab24bd1d4174dd3f48794b69438c82f8779c69e"
+  },
+  {
+    "path": "Prototype/Contact us/Order number (optional).png",
+    "bytes": 1799,
+    "sha256": "9c383d266603a97ec194e9eac98cb45b3dd33b862740d5e75f4b37fe0a52e4bc"
+  },
+  {
+    "path": "Prototype/Contact us/Our team can help with orders, returns, and your 5-year warranty..png",
+    "bytes": 4627,
+    "sha256": "d182ff377b8995da9a8335e2be36dabfb35d538a7220638e3d24631dd7212be0"
+  },
+  {
+    "path": "Prototype/Contact us/Privacy Policy Terms.png",
+    "bytes": 1528,
+    "sha256": "81059af6cb3b2b2f7c83e38f6358cc3d262e27e220f0e208c33bdd59fea06f3c"
+  },
+  {
+    "path": "Prototype/Contact us/Questions about finding your shade_ Our team is here to help..png",
+    "bytes": 4593,
+    "sha256": "bb8e9488dd263f209ba83a56b63bb6ca59d3d622379b269ffea7b170d89bfc95"
+  },
+  {
+    "path": "Prototype/Contact us/Rectangle-1.png",
+    "bytes": 166,
+    "sha256": "50183bd39596f2cb084583c40b88edf8741c09de5f662f3108c8a2dd56504ef6"
+  },
+  {
+    "path": "Prototype/Contact us/Rectangle.png",
+    "bytes": 166,
+    "sha256": "50183bd39596f2cb084583c40b88edf8741c09de5f662f3108c8a2dd56504ef6"
+  },
+  {
+    "path": "Prototype/Contact us/SHADECRAFT-1.png",
+    "bytes": 1430,
+    "sha256": "c62599caaa647e2004be8535667e64ffb4fcb106af4ccc1140e2650a7643f3e0"
+  },
+  {
+    "path": "Prototype/Contact us/SHADECRAFT.png",
+    "bytes": 2002,
+    "sha256": "f6d35f7b288717d64f96630e0cf95a0dc60a5790b2ee84a65431308698c68071"
+  },
+  {
+    "path": "Prototype/Contact us/SHIPPING, RETURNS & WARRANTY.png",
+    "bytes": 2413,
+    "sha256": "fdf83e95f2bda8b0b7a5250a4337b032059cda1517c153a2729430cd61af373d"
+  },
+  {
+    "path": "Prototype/Contact us/SHOP All awnings Residential Commercial Motorized.png",
+    "bytes": 2895,
+    "sha256": "bfe65ec15486bb92bd1aac735cc08d0d32688e80c5a637a27af5294fe383def4"
+  },
+  {
+    "path": "Prototype/Contact us/Send us a message.png",
+    "bytes": 3728,
+    "sha256": "ff55206c03be20ad25a4113255567eb78fda3c11530831a93080900fa3eeab9f"
+  },
+  {
+    "path": "Prototype/Contact us/Subject _ field.png",
+    "bytes": 404,
+    "sha256": "0f49f37dbd61a052b7f3809b9ab24bd1d4174dd3f48794b69438c82f8779c69e"
+  },
+  {
+    "path": "Prototype/Contact us/Subject _.png",
+    "bytes": 917,
+    "sha256": "d8bc0bf34c4d4db4dad863eec38c92b2e643f039d4c79f396597f891ef2727ac"
+  },
+  {
+    "path": "Prototype/Contact us/We typically respond within one business day..png",
+    "bytes": 3568,
+    "sha256": "481362bf5d1693bbbd00216dccc72cd2b9ae31db0c8141eafbd27deb843a2890"
+  },
+  {
+    "path": "Prototype/Contact us/What does the warranty cover_.png",
+    "bytes": 3092,
+    "sha256": "86e77cd48a430bda0ba87bf64551875ad1a592dbc830001d78ebf9673774ee03"
+  },
+  {
+    "path": "Prototype/Contact us/\u00a9 2026 ShadeCraft Awnings.png",
+    "bytes": 2266,
+    "sha256": "51d79400f141146e5ea6d0eed41bdce91c2fcc499723f6fc35356a351073246f"
+  },
+  {
+    "path": "Prototype/Contact us/\u2302.png",
+    "bytes": 463,
+    "sha256": "42160c7f62bae89969095080b63bee9aef2222b90821456536c6e4ed74b46357"
+  },
+  {
+    "path": "Prototype/Empty cart/Find the perfect shade for your space..png",
+    "bytes": 3492,
+    "sha256": "a9edef487939288504beae3ab9c0f8a503a372f98fd92ca2654ed9a0cd07c080"
+  },
+  {
+    "path": "Prototype/Empty cart/Go \u00b7 Shop.png",
+    "bytes": 2195,
+    "sha256": "ad8820a582db20d87dff31c2e7b44dfeffd58572bef50c8eb30b17686b77a471"
+  },
+  {
+    "path": "Prototype/Empty cart/Rectangle.png",
+    "bytes": 167,
+    "sha256": "cc3f4c9e91ad5dd585200d99211549513617adb3a444a61afe8fde383b4750c2"
+  },
+  {
+    "path": "Prototype/Empty cart/Your cart is empty..png",
+    "bytes": 5174,
+    "sha256": "04865357a3a1608cbfa537b263aa004adae8071c32461d8a58d960fb7620c0a6"
+  },
+  {
+    "path": "Prototype/Empty cart/\u2302 SHADECRAFT.png",
+    "bytes": 2093,
+    "sha256": "d516c56967da9721ed654113f5d354fcd626b48dccc6dfcb99e644e80bf8f24f"
+  },
+  {
+    "path": "Prototype/Home/$1,199.99.png",
+    "bytes": 1444,
+    "sha256": "0f1c135eff06afaa1e3ebcc170c8e0d9675fbd6424d1c0a04ac4e42b05c589f7"
+  },
+  {
+    "path": "Prototype/Home/$1,499.99.png",
+    "bytes": 1563,
+    "sha256": "25596f1b2901cef74d6b472c069f3329e6bbf9d0258aeffbac7ed7b06b1c730a"
+  },
+  {
+    "path": "Prototype/Home/$249.99.png",
+    "bytes": 1380,
+    "sha256": "ab24e9407d8daf355920573a1eda05c2e37a55b8f2845de1db92908c1cdfdfe7"
+  },
+  {
+    "path": "Prototype/Home/$899.99.png",
+    "bytes": 1396,
+    "sha256": "0300334a60989800e9d77e4070e34648769ca20da9e72566da8bd8a80d63be03"
+  },
+  {
+    "path": "Prototype/Home/12 available.png",
+    "bytes": 954,
+    "sha256": "51524180b51737f74096c910ecc83d62c3d8e3fb5b23412eaef0a029eb940efe"
+  },
+  {
+    "path": "Prototype/Home/25 available.png",
+    "bytes": 1042,
+    "sha256": "1a02c96b45bd030c3559c976445578f36d2a3f9b752ee5d336c93195e28dad1f"
+  },
+  {
+    "path": "Prototype/Home/5-Year Warranty.png",
+    "bytes": 1567,
+    "sha256": "75d90fedc617d67a1a02d2e209b6f914f16159ea2bbdab0592db5a2d7f92bb96"
+  },
+  {
+    "path": "Prototype/Home/6 available.png",
+    "bytes": 967,
+    "sha256": "46dc7ef2ca11937a541a8e8239358becee8aab6b1897e05dcbdf236d1b141648"
+  },
+  {
+    "path": "Prototype/Home/8 available.png",
+    "bytes": 934,
+    "sha256": "60d62d702e55409088436a2fbbf4a92c3b269e779b0be02e5848410704472cf4"
+  },
+  {
+    "path": "Prototype/Home/A little more room to live..png",
+    "bytes": 5962,
+    "sha256": "9fc7495273fdfb1dcd51ba7fc3e00b95bc4529b6e8660d34183b8400969caba5"
+  },
+  {
+    "path": "Prototype/Home/AWNINGS.png",
+    "bytes": 815,
+    "sha256": "c79ac4f34581063d0e98c65d384c5aaef203e163ba56bc3f98c0a3ade2c792c8"
+  },
+  {
+    "path": "Prototype/Home/About us Contact us Shipping & returns Warranty.png",
+    "bytes": 2936,
+    "sha256": "5a9e8e02529a54fcb03214b1af1ce910f59005c5ccce8ad834468e0bb2e2cee9"
+  },
+  {
+    "path": "Prototype/Home/All awnings Residential Commercial Motorized.png",
+    "bytes": 2725,
+    "sha256": "412be10a8e6fc3d30b78c8a98efa7478bba7f1eaebb1533872f1a0a5e5d816e8"
+  },
+  {
+    "path": "Prototype/Home/Announcement.png",
+    "bytes": 443,
+    "sha256": "a01133338b37646615abd8ebb35025e259154e10b8551f8156338897de819e6f"
+  },
+  {
+    "path": "Prototype/Home/Benefits.png",
+    "bytes": 1481,
+    "sha256": "8fc24389ec337130e6335fffc588a78af0cae34f0a783581000414dbeeb3a433"
+  },
+  {
+    "path": "Prototype/Home/Built to weather the years..png",
+    "bytes": 8194,
+    "sha256": "1fafa04a54f2f0e57910061ffc4a3988ef5226dd853f9ac4f12d2cbbbbe1a26e"
+  },
+  {
+    "path": "Prototype/Home/COMPANY.png",
+    "bytes": 946,
+    "sha256": "339fb4363172c7289507c3f5413528b48957cfb8b4520adcaf933692fbb13d9a"
+  },
+  {
+    "path": "Prototype/Home/Call to action shade.png",
+    "bytes": 3731,
+    "sha256": "04ea46face68884967bbd24b91171751370793c992366d501a6a74c7cbaa0e56"
+  },
+  {
+    "path": "Prototype/Home/Category shade-1.png",
+    "bytes": 514,
+    "sha256": "63bc967f20590027e9b28f104a35e0e0855c95e63a9267cff6db6dddf1d990c0"
+  },
+  {
+    "path": "Prototype/Home/Category shade-2.png",
+    "bytes": 514,
+    "sha256": "63bc967f20590027e9b28f104a35e0e0855c95e63a9267cff6db6dddf1d990c0"
+  },
+  {
+    "path": "Prototype/Home/Category shade.png",
+    "bytes": 514,
+    "sha256": "63bc967f20590027e9b28f104a35e0e0855c95e63a9267cff6db6dddf1d990c0"
+  },
+  {
+    "path": "Prototype/Home/Commercial photograph.png",
+    "bytes": 396538,
+    "sha256": "043b5637fbfba1fc935419659ee604dbc68d3354d3ae56c31f2a8f7db22ee286"
+  },
+  {
+    "path": "Prototype/Home/Complimentary shipping on orders over $1,000.png",
+    "bytes": 1764,
+    "sha256": "66a3f12194f51ed539ca543e99dc0b9a1ac050ac95f53166a20089d54612a7f5"
+  },
+  {
+    "path": "Prototype/Home/Craft photograph.png",
+    "bytes": 711538,
+    "sha256": "f55864e54f1d3516b2488f551ba6b83c5d9227c8d85436065b6f1143e30b08cb"
+  },
+  {
+    "path": "Prototype/Home/David \u00b7 Austin, TX.png",
+    "bytes": 1432,
+    "sha256": "b4d578cd0e31d27154d2781fc8849852818b0d186d446195be2d3c46b1035b83"
+  },
+  {
+    "path": "Prototype/Home/Designed for comfort. Built for the outdoors..png",
+    "bytes": 3664,
+    "sha256": "4a0da14a965b89c7e0030f32983454c2b869a7e0e216b49df99c2e6de65cbf2e"
+  },
+  {
+    "path": "Prototype/Home/Discover premium awnings that bring shade, comfort, and character to every outdoor space..png",
+    "bytes": 5439,
+    "sha256": "e46d7262f7ac84b0446e74e52f82034f22a68e3404fadd717828a8d98b1cf30d"
+  },
+  {
+    "path": "Prototype/Home/Easy Installation.png",
+    "bytes": 1481,
+    "sha256": "6ff8462e745d32bee757cca6d4aa0f6dfc4ccf0c5ffe9089078896d72a596e63"
+  },
+  {
+    "path": "Prototype/Home/Find your perfect shade..png",
+    "bytes": 5266,
+    "sha256": "3114bcb298c8d8fbd2391f1985a2317586e38675936ff21c988e7a4cc1e04690"
+  },
+  {
+    "path": "Prototype/Home/Footer.png",
+    "bytes": 2722,
+    "sha256": "6062403bc17588ef15b246f68225c9235e79d395ea21dd136af43c953f8c2ff8"
+  },
+  {
+    "path": "Prototype/Home/GET IN TOUCH.png",
+    "bytes": 971,
+    "sha256": "0013449e432fd585412094db1c3e4c1ae9b0bcda9628523694d1cd3e2e4c9427"
+  },
+  {
+    "path": "Prototype/Home/Garden photograph.png",
+    "bytes": 1417917,
+    "sha256": "8b787dd88b2447305fa9083fd51df2c7e387cecac0899d27d6f2bca1017d0652"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 About-1.png",
+    "bytes": 1427,
+    "sha256": "c0898c3919d1667afe0a12ece579486b084f83208bf3262a6102a1fa6ad24fb2"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 About.png",
+    "bytes": 1175,
+    "sha256": "3374e4b36af02605636692f551b0fcc501267e4e4d0ac3031854b4530d394d87"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Cart-1.png",
+    "bytes": 1767,
+    "sha256": "589fecc18730b86c4322f105e271b2779abeb327985805a25cdf876950fb2c35"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Cart-2.png",
+    "bytes": 1767,
+    "sha256": "589fecc18730b86c4322f105e271b2779abeb327985805a25cdf876950fb2c35"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Cart-3.png",
+    "bytes": 1767,
+    "sha256": "589fecc18730b86c4322f105e271b2779abeb327985805a25cdf876950fb2c35"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Cart.png",
+    "bytes": 1767,
+    "sha256": "589fecc18730b86c4322f105e271b2779abeb327985805a25cdf876950fb2c35"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Product-1.png",
+    "bytes": 2722,
+    "sha256": "c3576151171a3efc6e210c4f51af4a0155937462adf44d72712b100aedd09a12"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Product-2.png",
+    "bytes": 181978,
+    "sha256": "197d45295233f69afb5d569a599185d43c594bb4285d3045ac3bacdbfe2941e2"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Product-3.png",
+    "bytes": 2709,
+    "sha256": "b90d9f27a1b497017810cf876bb81dfe26eed2954a42e4b00b7dfbe02e0b2425"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Product-4.png",
+    "bytes": 218654,
+    "sha256": "2894aad7380ba7e44233883cd2c884afd8364d5300049f3ebb3e8a8ca9eee8a0"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Product-5.png",
+    "bytes": 2776,
+    "sha256": "08466fe35d2fd889f958934a21ac88ca4b2362931f89c78770d7abe224fc7fd9"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Product-6.png",
+    "bytes": 209898,
+    "sha256": "8ff0e8c048f4fcf83e3f8d4ac0255bf31019a3e6e935d21fd5bebdf8a3832ead"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Product-7.png",
+    "bytes": 3172,
+    "sha256": "15482ddb3f305f007fbae0aed70d2ee12e93d4253f24d5081d7920b5d94b08b3"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Product.png",
+    "bytes": 197226,
+    "sha256": "442e83740370b0c27fbb5745a358b548b4b8c89a4d762294fdb2de8ee3853144"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Shop-1.png",
+    "bytes": 1939,
+    "sha256": "03cd5ec4fb4e6a54f17c341b396f8eff9e53d184b465fa4236c8d1128edd17a5"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Shop-2.png",
+    "bytes": 1961,
+    "sha256": "b4c31b16a6308735b3d514470694b76518f99234fd63c48ec214dc6edba163c8"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Shop-3.png",
+    "bytes": 1951,
+    "sha256": "b41ef56011e8770a00bbe29a127ab7772173d258da5e5031bbc2fbc44ed1284a"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Shop-4.png",
+    "bytes": 1781,
+    "sha256": "53343a1e823871b4b8b40b33a0a4975bf9311d2398aa641b21e86271b86de465"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Shop-5.png",
+    "bytes": 1904,
+    "sha256": "9173deb440e5a5de287a1cf1c5b1d601371d576b51c73fe69249c74966fa3e56"
+  },
+  {
+    "path": "Prototype/Home/Go \u00b7 Shop.png",
+    "bytes": 1808,
+    "sha256": "9ee65456d993f0b311c50cee3078f380e720c1ff7ddfdf36932585ccb4c1e749"
+  },
+  {
+    "path": "Prototype/Home/Hero overlay.png",
+    "bytes": 5203,
+    "sha256": "b64f6dfad94eeeb0b15989e140f9c13651af521986d88e6148025119e03adc75"
+  },
+  {
+    "path": "Prototype/Home/Hero photograph.png",
+    "bytes": 1979610,
+    "sha256": "d2214db92e2eec08be773524577cd8baed651d130d5f482fbd50c50afbf753b5"
+  },
+  {
+    "path": "Prototype/Home/MADE TO LAST.png",
+    "bytes": 1192,
+    "sha256": "53f71db3228c3272dc82c43f4649026cd310328f1348b7467d6c9537e994afe6"
+  },
+  {
+    "path": "Prototype/Home/Made for moments outside..png",
+    "bytes": 6553,
+    "sha256": "6d3edb080ecb29897827a5e4d7f6f7f3fd575047cf2385cd0a4f74fcd136fbe8"
+  },
+  {
+    "path": "Prototype/Home/Make more of every moment outdoors..png",
+    "bytes": 2235,
+    "sha256": "d51d132accb30f388b8fb25ecd9623d2f5ebde83e4b85fe6ad0f5beea09a1968"
+  },
+  {
+    "path": "Prototype/Home/Make the outdoors yours..png",
+    "bytes": 8941,
+    "sha256": "03e72061d8c2d19cbf9388d6a6955a2e26e9add4a9a77168de7b28b60b84b9f1"
+  },
+  {
+    "path": "Prototype/Home/Mara \u00b7 Portland, OR.png",
+    "bytes": 1442,
+    "sha256": "1e1040e263c607fee4b713d15407603b6810d9f4b96c74ee52c4b3fafe55959e"
+  },
+  {
+    "path": "Prototype/Home/Motorized photograph.png",
+    "bytes": 341980,
+    "sha256": "3931545a4fdc27e81a3d491e2dde24ce34e6b2148a538e0224021a1dab676f84"
+  },
+  {
+    "path": "Prototype/Home/Nav \u00b7 About Us.png",
+    "bytes": 950,
+    "sha256": "ec44800d08df5efe942dc2c0abe5dc6089a975878a9c7b34cd48dcedaed512dd"
+  },
+  {
+    "path": "Prototype/Home/Nav \u00b7 Cart.png",
+    "bytes": 954,
+    "sha256": "b2f85769e8263a1cbd1cffb7d386d82715e62fc04dda5c7ba27323b4201d15a6"
+  },
+  {
+    "path": "Prototype/Home/Nav \u00b7 Contact Us.png",
+    "bytes": 1144,
+    "sha256": "42c8cdbd968a482d09bb5a5132febbe1ca8e46fd91888c4cb26158f2eb610c84"
+  },
+  {
+    "path": "Prototype/Home/Nav \u00b7 Home.png",
+    "bytes": 664,
+    "sha256": "443b603ddf0b24e09886279ecceaeee9a78923dbc4f5c7d78b715de607066ec7"
+  },
+  {
+    "path": "Prototype/Home/Nav \u00b7 Shop.png",
+    "bytes": 703,
+    "sha256": "951748147db21d4ca261134b93eb16fcb963ec399d912f8a82288940bb03251e"
+  },
+  {
+    "path": "Prototype/Home/Navigation.png",
+    "bytes": 814,
+    "sha256": "49ef8afb002dc8e86b4d97010f5f4dedf5555c8037d3588dc748a42ce5561ce3"
+  },
+  {
+    "path": "Prototype/Home/Nina \u00b7 Charleston, SC.png",
+    "bytes": 1673,
+    "sha256": "c1bb4afcc31917b9c383d6e721d79036a84b637ec5acfbe7988d4faae3a9b68e"
+  },
+  {
+    "path": "Prototype/Home/Our best sellers.png",
+    "bytes": 4334,
+    "sha256": "8d7f0885e5cd906944cb3197e5a222b08238df2da11cfff9fa0a21dceeb83d6c"
+  },
+  {
+    "path": "Prototype/Home/Premium Materials.png",
+    "bytes": 1677,
+    "sha256": "3aaee4ed52f1233285bf275f31d26dad711291d7a904cf98f5ce7b90b96dd2ff"
+  },
+  {
+    "path": "Prototype/Home/Privacy Policy Terms.png",
+    "bytes": 1528,
+    "sha256": "81059af6cb3b2b2f7c83e38f6358cc3d262e27e220f0e208c33bdd59fea06f3c"
+  },
+  {
+    "path": "Prototype/Home/Residential photograph.png",
+    "bytes": 368623,
+    "sha256": "ce56dd04cf2a14d934cb3369d816f82138c76b1cf55e79f23c0c975299548ac3"
+  },
+  {
+    "path": "Prototype/Home/SHADE FOR EVERY SPACE.png",
+    "bytes": 1943,
+    "sha256": "7a865d26c12286f84a075db5bcdf712dcd24ed65a99cdc16cc730fc7f697c795"
+  },
+  {
+    "path": "Prototype/Home/SHADECRAFT-1.png",
+    "bytes": 1430,
+    "sha256": "c62599caaa647e2004be8535667e64ffb4fcb106af4ccc1140e2650a7643f3e0"
+  },
+  {
+    "path": "Prototype/Home/SHADECRAFT.png",
+    "bytes": 2002,
+    "sha256": "f6d35f7b288717d64f96630e0cf95a0dc60a5790b2ee84a65431308698c68071"
+  },
+  {
+    "path": "Prototype/Home/SHOP.png",
+    "bytes": 618,
+    "sha256": "f386b804bc158706c2f96203c3dc3b059089c4b19b0682ecea95fa240b3858f5"
+  },
+  {
+    "path": "Prototype/Home/Search.png",
+    "bytes": 495,
+    "sha256": "13ec9410ef37a94ba496c3e7dd52e9bc6b0322194b9fdc714e44b1d1c5de88ca"
+  },
+  {
+    "path": "Prototype/Home/Story panel.png",
+    "bytes": 2369,
+    "sha256": "5f1e37e5a63b3d679ad1f2998d429dea3db9cc9bb481bca24de6c0bf84cb3dbe"
+  },
+  {
+    "path": "Prototype/Home/THE ART OF OUTDOOR LIVING.png",
+    "bytes": 1203,
+    "sha256": "6c67cbbf66258942991b3ad22a7132e4806cd5d7f07191266e11175c32519647"
+  },
+  {
+    "path": "Prototype/Home/THE COLLECTION.png",
+    "bytes": 1292,
+    "sha256": "a8b032a2de045234e93b933c86cdfe8e51e857b69dda1db63b4abc5dbc451525"
+  },
+  {
+    "path": "Prototype/Home/Thoughtfully engineered and made with premium materials, our awnings bring lasting comfort to the places you love most..png",
+    "bytes": 9516,
+    "sha256": "2b451901745da4ee4731736a1272dd7637f5e53e281e15e216a32f7f87892973"
+  },
+  {
+    "path": "Prototype/Home/WORDS FROM OUR CUSTOMERS.png",
+    "bytes": 2206,
+    "sha256": "352430c488596db00587b8045045e895544015827e4183f3790b6abe356990e8"
+  },
+  {
+    "path": "Prototype/Home/Weather Resistant.png",
+    "bytes": 1749,
+    "sha256": "04c7b67da440fa79d733b9670c9ff085146d6e3972831803370d73ff655fb748"
+  },
+  {
+    "path": "Prototype/Home/support@shadecraft.example (800) 555-0142 Mon\u2013Fri, 9am\u20135pm ET.png",
+    "bytes": 3850,
+    "sha256": "069742d36777f97930ee676a1e684b1abaf202c39d10816e7ee7c2172ff56914"
+  },
+  {
+    "path": "Prototype/Home/\u00a9 2026 ShadeCraft Awnings.png",
+    "bytes": 2266,
+    "sha256": "51d79400f141146e5ea6d0eed41bdce91c2fcc499723f6fc35356a351073246f"
+  },
+  {
+    "path": "Prototype/Home/\u201cBeautifully made, easy to install, and a pleasure to use every day.\u201d.png",
+    "bytes": 7969,
+    "sha256": "278b117ecbdb38d56ed3d34ca3c49b7657cb219a728e7bc973d41495e560316c"
+  },
+  {
+    "path": "Prototype/Home/\u201cExactly the thoughtful detail our storefront needed.\u201d.png",
+    "bytes": 6292,
+    "sha256": "037f79228ed6d27a1d73f46b05c8353a33f96a93e15decf9ee077ce10a3aca0d"
+  },
+  {
+    "path": "Prototype/Home/\u201cOur patio finally feels like another room. The quality is exceptional.\u201d.png",
+    "bytes": 7751,
+    "sha256": "582f463fe4357da175563d404f095afc3670d49313417dc7ec1cf62477bde2e5"
+  },
+  {
+    "path": "Prototype/Home/\u2301.png",
+    "bytes": 326,
+    "sha256": "abe2aae240e99f04a94cc0f43f567ec107a22e3815387c64ba8ceb092f71cd7a"
+  },
+  {
+    "path": "Prototype/Home/\u2302.png",
+    "bytes": 463,
+    "sha256": "42160c7f62bae89969095080b63bee9aef2222b90821456536c6e4ed74b46357"
+  },
+  {
+    "path": "Prototype/Home/\u25c7.png",
+    "bytes": 506,
+    "sha256": "de6e52c601b5f30a84166757796479a42bb1256eaf688b12ec8e834a7b661399"
+  },
+  {
+    "path": "Prototype/Home/\u2605\u2605\u2605\u2605\u2605-1.png",
+    "bytes": 961,
+    "sha256": "2db15938a3186c399fda2567eb038c33c614b9ed0c9b0e6266132bee02722a9d"
+  },
+  {
+    "path": "Prototype/Home/\u2605\u2605\u2605\u2605\u2605-2.png",
+    "bytes": 961,
+    "sha256": "2db15938a3186c399fda2567eb038c33c614b9ed0c9b0e6266132bee02722a9d"
+  },
+  {
+    "path": "Prototype/Home/\u2605\u2605\u2605\u2605\u2605.png",
+    "bytes": 961,
+    "sha256": "2db15938a3186c399fda2567eb038c33c614b9ed0c9b0e6266132bee02722a9d"
+  },
+  {
+    "path": "Prototype/Home/\u263c.png",
+    "bytes": 746,
+    "sha256": "d5e867accb9e9ea23c34a94481e114490f9160eb0fd4a036e15f650b13ee0d8d"
+  },
+  {
+    "path": "Prototype/Home/\u2713.png",
+    "bytes": 307,
+    "sha256": "e24f8c6b9b36e429eb58acfe87da11004bc0ad695efa7f7aae0aaf8e5aa1a3c0"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/$1,499.99.png",
+    "bytes": 1232,
+    "sha256": "bb50fc4c7546e6a2020d871db220d2e681a48985ce3b40d43999b84610053b21"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/$899.99.png",
+    "bytes": 1241,
+    "sha256": "29c9088d0a6634d65113e331c8f51a4339a67ee322bb118bb49d3551cdef91ad"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/A little more room to live..png",
+    "bytes": 4919,
+    "sha256": "4049478e9aca6d50ffdc9fb64e889bb21af3224070bf1d843832742f2c8d2b2d"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Announcement.png",
+    "bytes": 260,
+    "sha256": "216570604d2bad7737dafa41247d1cf94721c6743ffe003ed39dd59b714b49bd"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Bag (0).png",
+    "bytes": 801,
+    "sha256": "e22392016e0770ad3bc85fdb353e964982d17d57aadda1bc673de7126b56d7bd"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Commercial Awnings \u2192.png",
+    "bytes": 1770,
+    "sha256": "59ea197fc9322df55708a815cddcbe6825cbbe1f9b8b4a068845278fec23d6f3"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Commercial category.png",
+    "bytes": 217019,
+    "sha256": "3a84599f3861e98766f35da8a7eb537bc476e5a9aea98449ac07064a3fd52cef"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Complimentary shipping on orders over $1,000.png",
+    "bytes": 1420,
+    "sha256": "8ce0829a0da2b39f48dbd6e8a433f4581f457d0e154401f494aa872181fffbb6"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Designed for comfort. Built for the outdoors..png",
+    "bytes": 2661,
+    "sha256": "7960c0c9116431e731a6d13decc6626307ebf3dbeabf8002229452ade5a6f994"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Discover premium awnings that bring shade, comfort, and character to every outdoor space..png",
+    "bytes": 4428,
+    "sha256": "d976a39dc8801cac868b358d977881acfe78a917f13fbe3ffbf28c0d8df65c73"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Go \u00b7 Shop-1.png",
+    "bytes": 2027,
+    "sha256": "96917d83fafbbc00e3fd7abee34ba342bede390bfee1e5770451d07bd3760adc"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Go \u00b7 Shop.png",
+    "bytes": 1752,
+    "sha256": "d385ea96b2486bd3a14a40627a18228c3bdf028584a60697a54726e216e9c31d"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Hero shade.png",
+    "bytes": 1792,
+    "sha256": "054680e07c459cf14e2a5813f360943e96fdd456a4e0e8f7f0b2e3924e43d581"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Make the outdoors yours..png",
+    "bytes": 4969,
+    "sha256": "e9c27eb07eeb530366f23e10ecff70ed17ca0a4e4f465fc3f5fa4d51848cc339"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Mobile footer.png",
+    "bytes": 823,
+    "sha256": "cc709eec9b45ce0bf2b21f4d1cdffe060ee323e34eb68c507da6b913fad1c20b"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Mobile hero photograph.png",
+    "bytes": 457728,
+    "sha256": "4806fbeedf783047748b058b39533a7ddcbbd0bceb8d6e4a090f97d7fc8522d0"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Mobile navigation.png",
+    "bytes": 365,
+    "sha256": "bc6fb9ebda709684ee3a65f6696107f04142e589c98840b3bf59f4495c57f594"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Motorized Luxury Awning.png",
+    "bytes": 2156,
+    "sha256": "0a80a529b4c54aa8e447da056b40b7199eca20b3d04d4b703a43fe22464d743a"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Our best sellers.png",
+    "bytes": 3629,
+    "sha256": "e4c2c0400a4b301541a516ae18e047ad33f5474edd855123f52fcd8d882dfa2c"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Product image-1.png",
+    "bytes": 69037,
+    "sha256": "3769f03fd9e4b9607f0acd88f0e364e098f99fb11a895bab9b167ac21b3a8dcc"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Product image.png",
+    "bytes": 73846,
+    "sha256": "2d154b3ebd9ed989f73ff90c52ea07b69e3ce66d55221b462b55d623ff90fcf9"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Residential Awnings \u2192.png",
+    "bytes": 1862,
+    "sha256": "4e93795ec4d19d52444621895979808af386ad1c0196e483b3c725600110fee5"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Residential category.png",
+    "bytes": 209143,
+    "sha256": "7ff6bb5aa6baec29ab6cc9444a15dbe8364148db3815e5690c94a83117e5324f"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Retractable Patio Awning.png",
+    "bytes": 2218,
+    "sha256": "bd315a6d0ac4dbb728b1219b7daadd3f25c51550ce4b764bcae8d45b41c9274c"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/SHADE FOR EVERY SPACE.png",
+    "bytes": 1862,
+    "sha256": "60b6589fd8de0434d05b175925a3531027071a402d9ee90f00776bd96861a657"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/SHADECRAFT-1.png",
+    "bytes": 1203,
+    "sha256": "518ff997b4fa26813481f0d86ecfae3beff0788c999bed238c4ec26150c4de05"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/SHADECRAFT.png",
+    "bytes": 1588,
+    "sha256": "c882ffbf618aee5d44f92f3d54a680e6ad3d6cabdafb07da4db80a39cd5beac4"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Shop About us Contact us.png",
+    "bytes": 1155,
+    "sha256": "1e54e6838cf5a2b2ef4a42e25d0ea8f35dc98e4d4b28a0973d561f3dfb2bda67"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/THE ART OF OUTDOOR LIVING.png",
+    "bytes": 1140,
+    "sha256": "11d397c895b3c4bc52ba73055f6015df017992363d1d4791b76f0794e6f4e280"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/THE COLLECTION.png",
+    "bytes": 1186,
+    "sha256": "abbcd6c62c895ed6ddfcbcae874514644aebb0d8e124f91f9c4dac85b548dd5f"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/Weather resistant \u00b7 5-year warranty.png",
+    "bytes": 2687,
+    "sha256": "801305719fac07d51d4a39cb4d259b4550413d4b98d7110914a9cba02b0b5464"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/\u00a9 2026 ShadeCraft Awnings.png",
+    "bytes": 1987,
+    "sha256": "bbbde4a5f98ccec57e52373d181270cec47dd085e9a637e03f01da275efafb76"
+  },
+  {
+    "path": "Prototype/Home \u00b7 Mobile/\u2630.png",
+    "bytes": 226,
+    "sha256": "f673f5a0c1fa17e828a07273f46de004fc0f4d7cde46363fa221c1cb75ba69c5"
+  },
+  {
+    "path": "Prototype/Insufficient stock/Go \u00b7 Cart.png",
+    "bytes": 1642,
+    "sha256": "fac1feb92ebc3df28eb0ae7ffed26fd9607e704b066092f6630aaebc8626dba7"
+  },
+  {
+    "path": "Prototype/Insufficient stock/Rectangle.png",
+    "bytes": 167,
+    "sha256": "cc3f4c9e91ad5dd585200d99211549513617adb3a444a61afe8fde383b4750c2"
+  },
+  {
+    "path": "Prototype/Insufficient stock/Unfortunately, only 4 Pergola Retractable Canopies are currently available. Please update your cart to continue..png",
+    "bytes": 9040,
+    "sha256": "0f381e4a600eca1ef912baf20dc3853500644b90f2a146cdbad5abf886195c06"
+  },
+  {
+    "path": "Prototype/Insufficient stock/We need to update your cart..png",
+    "bytes": 7041,
+    "sha256": "18196c31153923b56a17eab470e6e5ebc70ea00909049218e3a570ce13a90ada"
+  },
+  {
+    "path": "Prototype/Insufficient stock/\u2302 SHADECRAFT.png",
+    "bytes": 2093,
+    "sha256": "d516c56967da9721ed654113f5d354fcd626b48dccc6dfcb99e644e80bf8f24f"
+  },
+  {
+    "path": "Prototype/Mobile_menu/Close menu.png",
+    "bytes": 369,
+    "sha256": "fe882d9b042f1b136e020e80d4828e7a12dec8690c56396365fe43614707cabd"
+  },
+  {
+    "path": "Prototype/Mobile_menu/Menu background.png",
+    "bytes": 1853,
+    "sha256": "e544fcad205132d554b73e9181b93ba5696b5376df1b3c4c5a75755091f2604a"
+  },
+  {
+    "path": "Prototype/Mobile_menu/Mobile \u00b7 About Us.png",
+    "bytes": 1607,
+    "sha256": "e576640e23bc32a21258c562da5aab40952bd13d258a5a2e559a395a2aa31c11"
+  },
+  {
+    "path": "Prototype/Mobile_menu/Mobile \u00b7 Contact Us.png",
+    "bytes": 1870,
+    "sha256": "f6bea1eda513fc66cf4ac188102b48adf0bf69bb50f6b08b74458a6005a7ef55"
+  },
+  {
+    "path": "Prototype/Mobile_menu/Mobile \u00b7 Home.png",
+    "bytes": 1125,
+    "sha256": "e427b5888a75464869c108160ed92cb0abd18b443aa05f7575b290d63334b62e"
+  },
+  {
+    "path": "Prototype/Mobile_menu/Mobile \u00b7 Shop.png",
+    "bytes": 1189,
+    "sha256": "37ae8f18d1a5c19127cb6c63c0e093266be59aebc0fbe955046d59dc3faa3c07"
+  },
+  {
+    "path": "Prototype/Mobile_menu/SHADECRAFT.png",
+    "bytes": 1588,
+    "sha256": "c882ffbf618aee5d44f92f3d54a680e6ad3d6cabdafb07da4db80a39cd5beac4"
+  },
+  {
+    "path": "Prototype/Order confirmation/$899.99.png",
+    "bytes": 1349,
+    "sha256": "1cc8467e7a60560bb21e5feafbe49d949798e8a4f936831db279763d3cb7bc68"
+  },
+  {
+    "path": "Prototype/Order confirmation/CONFIRMATION SC-2026-8F42A1.png",
+    "bytes": 2531,
+    "sha256": "3fe82324c5210b30dab7da61ab520aa444e460b393483a1ce9beb455268d2dd1"
+  },
+  {
+    "path": "Prototype/Order confirmation/Checkout header.png",
+    "bytes": 856,
+    "sha256": "f1a10008b7e6beb45c808e313bd418132227a36fd447558f092079be1a0963b6"
+  },
+  {
+    "path": "Prototype/Order confirmation/Confirmation summary.png",
+    "bytes": 2355,
+    "sha256": "85d8198f55ae6bbb7569f84f786a9f747607fdb1cae60a9562b8e538976c3699"
+  },
+  {
+    "path": "Prototype/Order confirmation/Go \u00b7 Home.png",
+    "bytes": 1652,
+    "sha256": "b676cacca58144e4b9c021927bdf55d96e6b56f454ddae4b9fcd3ecb40c79ad0"
+  },
+  {
+    "path": "Prototype/Order confirmation/Go \u00b7 Shop.png",
+    "bytes": 2196,
+    "sha256": "94cbbb6071e903605900bf96f8ed8ff0bb1bae35b7fd7464b01ccd87bb9700d0"
+  },
+  {
+    "path": "Prototype/Order confirmation/Natural \u00b7 Quantity 1.png",
+    "bytes": 1686,
+    "sha256": "af56b30e36b07afb360fec66d1600f473a9f1183dcfd5bb64a9b312f3e4927aa"
+  },
+  {
+    "path": "Prototype/Order confirmation/PAYMENT Demo Visa ending in 4242 Estimated delivery_ 5\u20138 business days.png",
+    "bytes": 5484,
+    "sha256": "209f08e1574c2fd4005b8c47fc2a97a1806092f3c79ea0fefcd33a99a62af4ff"
+  },
+  {
+    "path": "Prototype/Order confirmation/Purchased product.png",
+    "bytes": 69510,
+    "sha256": "a193b9d3f6bddd1b55d834686bddfdbe2c11f01059b93858e02c32c01eaef41e"
+  },
+  {
+    "path": "Prototype/Order confirmation/Rectangle.png",
+    "bytes": 165,
+    "sha256": "45a4ce3c772300d3e50b90334b8e9622e1da2f6758735208532279be684a321e"
+  },
+  {
+    "path": "Prototype/Order confirmation/Retractable Patio Awning.png",
+    "bytes": 3052,
+    "sha256": "e2a8dccf799c859fe3ed08345fff40bc42bc2ea91b14a13a3b68a82e236607d5"
+  },
+  {
+    "path": "Prototype/Order confirmation/SHIP TO Alex Morgan 120 Garden Lane Portland, OR 97205.png",
+    "bytes": 4546,
+    "sha256": "95312800d59553b305bbad919c0e462418e5e4d2f5abfe57aedbaa14443b7d65"
+  },
+  {
+    "path": "Prototype/Order confirmation/TOTAL $1,017.48.png",
+    "bytes": 1845,
+    "sha256": "25c42b26b3fe5721904422da59d8909918709d22dfc64f782a404372d84732c8"
+  },
+  {
+    "path": "Prototype/Order confirmation/Thank you for your order..png",
+    "bytes": 6981,
+    "sha256": "cf7ed1af7b2f0fc8fcc1142195570a7cd8b351ca0ade7253086fc6d073df766b"
+  },
+  {
+    "path": "Prototype/Order confirmation/Your outdoor moments are on their way..png",
+    "bytes": 3423,
+    "sha256": "f2b0f3cf3033e3fd110d40660cb4ec6e3c17f5fb84693eb75c5f6ffcfe77f530"
+  },
+  {
+    "path": "Prototype/Order confirmation/\u2302 SHADECRAFT.png",
+    "bytes": 2093,
+    "sha256": "d516c56967da9721ed654113f5d354fcd626b48dccc6dfcb99e644e80bf8f24f"
+  },
+  {
+    "path": "Prototype/Order confirmation/\u2713.png",
+    "bytes": 502,
+    "sha256": "47ef62b91358725c8b26e3c1b257e297f1be411ba95432691f8cc2eb949eb9c4"
+  },
+  {
+    "path": "Prototype/Product detail/$1,199.99.png",
+    "bytes": 1309,
+    "sha256": "743f4bd4d9fc364ada4e0bfeb1b03d2c6f9726730c19e0de049f3cb5efcd8eba"
+  },
+  {
+    "path": "Prototype/Product detail/$1,499.99.png",
+    "bytes": 1378,
+    "sha256": "f996e689c6d660539c825ed5f094ac3adfe92c3ab750b91f5b3ae9ca13b7351e"
+  },
+  {
+    "path": "Prototype/Product detail/$649.99.png",
+    "bytes": 1269,
+    "sha256": "7c5b30e0844fdb956234659e8cc8c97af9c03403f11b81842dad28222fe05d10"
+  },
+  {
+    "path": "Prototype/Product detail/$899.99.png",
+    "bytes": 2070,
+    "sha256": "38ced9bf910bdc61cf551566ab525ab2f3b7b6d8e698f85636bcde0b07694b90"
+  },
+  {
+    "path": "Prototype/Product detail/12 ft width \u00b7 10 ft projection \u00b7 powder-coated aluminum.png",
+    "bytes": 3379,
+    "sha256": "25fd9f80ce37b1d106442878ef983504acc7b530090775227af05c90113299cf"
+  },
+  {
+    "path": "Prototype/Product detail/AWNINGS.png",
+    "bytes": 815,
+    "sha256": "c79ac4f34581063d0e98c65d384c5aaef203e163ba56bc3f98c0a3ade2c792c8"
+  },
+  {
+    "path": "Prototype/Product detail/Announcement.png",
+    "bytes": 443,
+    "sha256": "a01133338b37646615abd8ebb35025e259154e10b8551f8156338897de819e6f"
+  },
+  {
+    "path": "Prototype/Product detail/Commercial Storefront Awning.png",
+    "bytes": 2838,
+    "sha256": "152e6e7cc392d69bbd547f8e4268a1354925f2ae7d37ec4a8bc6cbee9d03e410"
+  },
+  {
+    "path": "Prototype/Product detail/Complimentary shipping on orders over $1,000 5-year warranty \u00b7 Easy installation.png",
+    "bytes": 5480,
+    "sha256": "4652d26290e82b1a80121d3434e026fc296b15a1772f07e6a7e9ad8ddf31944d"
+  },
+  {
+    "path": "Prototype/Product detail/Complimentary shipping on orders over $1,000.png",
+    "bytes": 1764,
+    "sha256": "66a3f12194f51ed539ca543e99dc0b9a1ac050ac95f53166a20089d54612a7f5"
+  },
+  {
+    "path": "Prototype/Product detail/Dimensions 12 ft W \u00d7 10 ft projection.png",
+    "bytes": 2693,
+    "sha256": "87664f8dad2e3099bff9ddbf0b672724adc6f5168b82918b9a7d0cd0843d9788"
+  },
+  {
+    "path": "Prototype/Product detail/Fabric Solution-dyed acrylic/Natural.png",
+    "bytes": 2611,
+    "sha256": "edb88c95de12f59fc055f751536dd07e60a5eeefc4c17ac671a5efadf4adab55"
+  },
+  {
+    "path": "Prototype/Product detail/Freestanding Garden Awning.png",
+    "bytes": 2838,
+    "sha256": "adcc0de6f5b931e639d28d26ac814fd25ad26cb46adc259a8dbc389146fb84ef"
+  },
+  {
+    "path": "Prototype/Product detail/Gallery thumbnail 1.png",
+    "bytes": 36728,
+    "sha256": "8fed47fe625120148ca7f655adf946a4f27b94eca3fed856e43727cbbd2639fa"
+  },
+  {
+    "path": "Prototype/Product detail/Gallery thumbnail 2.png",
+    "bytes": 37005,
+    "sha256": "34e37aade132f75002591b16e229af7b9e4cd573e83ae290b8f843c80fb4bb1b"
+  },
+  {
+    "path": "Prototype/Product detail/Gallery thumbnail 3.png",
+    "bytes": 35015,
+    "sha256": "f6b36eb36978c3a8734ca39fc2bc5f6d363f823ca2c98316ace4dfb69f1047a2"
+  },
+  {
+    "path": "Prototype/Product detail/Go \u00b7 Cart.png",
+    "bytes": 1659,
+    "sha256": "9debe705973888c864026b28307b9bad47c8dd22ba78934803c4ff9f89835e09"
+  },
+  {
+    "path": "Prototype/Product detail/Home/Shop/Retractable Patio Awning.png",
+    "bytes": 2791,
+    "sha256": "fc95552ed0f797d549952380bc8f6e92294c007ebeb88e1ba887caa8a0f0d6bb"
+  },
+  {
+    "path": "Prototype/Product detail/Installation.png",
+    "bytes": 1368,
+    "sha256": "84077485eb06f60665c2ecb8eba2c2014386a7fe565a07799b6e0a65645fb994"
+  },
+  {
+    "path": "Prototype/Product detail/Main product photograph.png",
+    "bytes": 848703,
+    "sha256": "b55f417bd1b7c5f6365d3f560d677122ef8aab4196b333fb2cdcedfe5934239f"
+  },
+  {
+    "path": "Prototype/Product detail/Make room for more time outside. This beautifully crafted retractable awning brings effortless shade to your patio, with durable fabric and a streamlined profile..png",
+    "bytes": 12358,
+    "sha256": "d285a192fe82031f7028d71f640f7645866b888eb6a83bd3af0406607cd1783f"
+  },
+  {
+    "path": "Prototype/Product detail/Motorized Luxury Awning.png",
+    "bytes": 2443,
+    "sha256": "8d88adfa6e7066078e99118a84841ad5a548249ae20f99db2467703e331b9f25"
+  },
+  {
+    "path": "Prototype/Product detail/Nav \u00b7 About Us.png",
+    "bytes": 950,
+    "sha256": "ec44800d08df5efe942dc2c0abe5dc6089a975878a9c7b34cd48dcedaed512dd"
+  },
+  {
+    "path": "Prototype/Product detail/Nav \u00b7 Cart.png",
+    "bytes": 874,
+    "sha256": "cc59b13ec450949e2ff8bf92321ecd44b4aebfe70e2e13db0370ff4d626f33fd"
+  },
+  {
+    "path": "Prototype/Product detail/Nav \u00b7 Contact Us.png",
+    "bytes": 1144,
+    "sha256": "42c8cdbd968a482d09bb5a5132febbe1ca8e46fd91888c4cb26158f2eb610c84"
+  },
+  {
+    "path": "Prototype/Product detail/Nav \u00b7 Home.png",
+    "bytes": 605,
+    "sha256": "710b37253b3cf2a794469ca9289ea27f3b61fbf8712a3eca9eda1a66f855b2fe"
+  },
+  {
+    "path": "Prototype/Product detail/Nav \u00b7 Shop.png",
+    "bytes": 747,
+    "sha256": "5b91347837e2a67d81224031949e4669dedda4d0231a6a3772267f348ef90d3a"
+  },
+  {
+    "path": "Prototype/Product detail/Navigation.png",
+    "bytes": 814,
+    "sha256": "49ef8afb002dc8e86b4d97010f5f4dedf5555c8037d3588dc748a42ce5561ce3"
+  },
+  {
+    "path": "Prototype/Product detail/Product details.png",
+    "bytes": 3623,
+    "sha256": "1654943fdb218121543d6990ad50dc5b021b7d22a3ab5ff502e2da9a904cdd01"
+  },
+  {
+    "path": "Prototype/Product detail/QUANTITY.png",
+    "bytes": 864,
+    "sha256": "440f76f901fd729d903167a08d7fd3157cf6c6d1ba05117ad8ab40d44dbce801"
+  },
+  {
+    "path": "Prototype/Product detail/Quantity selector.png",
+    "bytes": 302,
+    "sha256": "52121e598d0c29f0e1e1840b84b4159f0cb355f8ea41bf6d6d101007d0a0b8c2"
+  },
+  {
+    "path": "Prototype/Product detail/RESIDENTIAL AWNINGS.png",
+    "bytes": 1818,
+    "sha256": "c9b15ed9b65416c1e3765ee766f17c447cae235bfc95839fdabd32390beeea1b"
+  },
+  {
+    "path": "Prototype/Product detail/Rectangle-1.png",
+    "bytes": 166,
+    "sha256": "50183bd39596f2cb084583c40b88edf8741c09de5f662f3108c8a2dd56504ef6"
+  },
+  {
+    "path": "Prototype/Product detail/Rectangle-2.png",
+    "bytes": 165,
+    "sha256": "4511163308f71c2ab12b4283fb165fae9ab28083777714f2dd98cc58dd0dd765"
+  },
+  {
+    "path": "Prototype/Product detail/Rectangle-3.png",
+    "bytes": 165,
+    "sha256": "4511163308f71c2ab12b4283fb165fae9ab28083777714f2dd98cc58dd0dd765"
+  },
+  {
+    "path": "Prototype/Product detail/Rectangle-4.png",
+    "bytes": 165,
+    "sha256": "4511163308f71c2ab12b4283fb165fae9ab28083777714f2dd98cc58dd0dd765"
+  },
+  {
+    "path": "Prototype/Product detail/Rectangle.png",
+    "bytes": 164,
+    "sha256": "a0537e437ac9b7e6051a57d3b4faa58cc918bf5b885752b1f6eac199686e91c3"
+  },
+  {
+    "path": "Prototype/Product detail/Related product-1.png",
+    "bytes": 213316,
+    "sha256": "779af6e057b47f56cd7f901cfdf5df6507c682db5db94868c4a5fc11432669a4"
+  },
+  {
+    "path": "Prototype/Product detail/Related product-2.png",
+    "bytes": 210469,
+    "sha256": "7a38f76ccd7572c5ad9abfe2c54be7aaffb1b2714756c5755a6b4d2de80be519"
+  },
+  {
+    "path": "Prototype/Product detail/Related product.png",
+    "bytes": 189017,
+    "sha256": "7300cfc7d5871db394481515c44853fadddfda0e03a8bbf6a0c9ed824ee8710d"
+  },
+  {
+    "path": "Prototype/Product detail/Retractable Patio Awning.png",
+    "bytes": 8339,
+    "sha256": "cd3f7bbc8105acfc871afa1325164101b7fa09e20da7cefd81257fe3e3e62b04"
+  },
+  {
+    "path": "Prototype/Product detail/SHADECRAFT.png",
+    "bytes": 2002,
+    "sha256": "f6d35f7b288717d64f96630e0cf95a0dc60a5790b2ee84a65431308698c68071"
+  },
+  {
+    "path": "Prototype/Product detail/Shipping & returns.png",
+    "bytes": 2054,
+    "sha256": "dcf0b113e5c6565eaf86fd51535a5792bf0b94cd713ec070ecb48469dce1e2cd"
+  },
+  {
+    "path": "Prototype/Product detail/Ships in 2\u20134 business days \u00b7 returns accepted within 30 days.png",
+    "bytes": 4150,
+    "sha256": "4008e94be2ade55136ac412d8b065eaec2a37bd1e15a1ad805b02622a5d86603"
+  },
+  {
+    "path": "Prototype/Product detail/Specifications.png",
+    "bytes": 1859,
+    "sha256": "89885ed0c9a83383bba90387b75bac67c726d65fb0cdf3cb2b9c583741bbf50e"
+  },
+  {
+    "path": "Prototype/Product detail/Wall mounting hardware included \u00b7 two-person installation recommended.png",
+    "bytes": 4408,
+    "sha256": "e6a536d711c64cd830877bee547387b6e9c4a297e8ac2ff84830c7ecd448732e"
+  },
+  {
+    "path": "Prototype/Product detail/You may also like.png",
+    "bytes": 4419,
+    "sha256": "71242b3a08faabd689cc61aac3e2ff78b6da73e7ef090b9925fbf5c5098a9354"
+  },
+  {
+    "path": "Prototype/Product detail/\u2022 Weather-resistant woven fabric \u2022 Powder-coated aluminum frame \u2022 Smooth manual retractable mechanism \u2022 5-year limited warranty.png",
+    "bytes": 8845,
+    "sha256": "c6bdfd41873246196a3d365a2be62bdbb581299dcf36f4042c982529a89e26d5"
+  },
+  {
+    "path": "Prototype/Product detail/\u2212 1 +.png",
+    "bytes": 375,
+    "sha256": "25b1bd0e523cf0d36763744e45f5fb1277d2dcba56ce93309ae5d31a00c681ee"
+  },
+  {
+    "path": "Prototype/Product detail/\u2302.png",
+    "bytes": 463,
+    "sha256": "42160c7f62bae89969095080b63bee9aef2222b90821456536c6e4ed74b46357"
+  },
+  {
+    "path": "Prototype/Product detail/\u25cf In stock \u00b7 12 available.png",
+    "bytes": 1961,
+    "sha256": "74a0a44a991f70648895f591c0cb5cc6f14cf0286d32d834b2e23d60409cf6e7"
+  },
+  {
+    "path": "Prototype/Shop/$0 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 $2,000.png",
+    "bytes": 1355,
+    "sha256": "c134a1c28cf4f21d87a3bf6f430355b79c58f0b6ef89263906066df83c23a19e"
+  },
+  {
+    "path": "Prototype/Shop/$1,199.99.png",
+    "bytes": 1444,
+    "sha256": "0f1c135eff06afaa1e3ebcc170c8e0d9675fbd6424d1c0a04ac4e42b05c589f7"
+  },
+  {
+    "path": "Prototype/Shop/$1,499.99.png",
+    "bytes": 1563,
+    "sha256": "25596f1b2901cef74d6b472c069f3329e6bbf9d0258aeffbac7ed7b06b1c730a"
+  },
+  {
+    "path": "Prototype/Shop/$1,899.99.png",
+    "bytes": 1580,
+    "sha256": "b7b05500236c840a7f29041b49eb7263b5797041a4b8ec52021581d14034da57"
+  },
+  {
+    "path": "Prototype/Shop/$189.99.png",
+    "bytes": 1345,
+    "sha256": "41f5fb387ffbb51bbe115f88129487d68f2d1d4bead64966b50e782a558e854c"
+  },
+  {
+    "path": "Prototype/Shop/$249.99.png",
+    "bytes": 1380,
+    "sha256": "ab24e9407d8daf355920573a1eda05c2e37a55b8f2845de1db92908c1cdfdfe7"
+  },
+  {
+    "path": "Prototype/Shop/$349.99.png",
+    "bytes": 1370,
+    "sha256": "ace62803db9945a3845a1b33a6f64a5cda87a7f576ddff6381832299de97f3db"
+  },
+  {
+    "path": "Prototype/Shop/$649.99.png",
+    "bytes": 1348,
+    "sha256": "daded1d1cf3d3987bece75dc1d2b3c77ed39dd28af963274889cf06f2fc60480"
+  },
+  {
+    "path": "Prototype/Shop/$899.99.png",
+    "bytes": 1396,
+    "sha256": "0300334a60989800e9d77e4070e34648769ca20da9e72566da8bd8a80d63be03"
+  },
+  {
+    "path": "Prototype/Shop/10 available.png",
+    "bytes": 984,
+    "sha256": "b229bad41a0d3543126fbd346251c46c58e7836bacedebe720acccd119c45aff"
+  },
+  {
+    "path": "Prototype/Shop/12 available.png",
+    "bytes": 954,
+    "sha256": "51524180b51737f74096c910ecc83d62c3d8e3fb5b23412eaef0a029eb940efe"
+  },
+  {
+    "path": "Prototype/Shop/15 available.png",
+    "bytes": 969,
+    "sha256": "83fe5d78a6c879268ec50cb38c43182249b72185c3f004f681c9e26f5799d109"
+  },
+  {
+    "path": "Prototype/Shop/20 available.png",
+    "bytes": 1071,
+    "sha256": "bd253c2c51a41ea4d9c9d3c41e1fe8de9db5cee921006a6bc2e85014c8f08678"
+  },
+  {
+    "path": "Prototype/Shop/25 available.png",
+    "bytes": 1038,
+    "sha256": "12e1e406517a4ec7b1f786426d3811bdc3f195c1e91e528f1367a5dfde3edd51"
+  },
+  {
+    "path": "Prototype/Shop/4 available \u00b7 Low stock.png",
+    "bytes": 1636,
+    "sha256": "1eae305d96f5d2a80fb2bc0f170e556dd8c48cce1a9d513efc8edb19d164c606"
+  },
+  {
+    "path": "Prototype/Shop/6 available.png",
+    "bytes": 967,
+    "sha256": "46dc7ef2ca11937a541a8e8239358becee8aab6b1897e05dcbdf236d1b141648"
+  },
+  {
+    "path": "Prototype/Shop/8 available.png",
+    "bytes": 934,
+    "sha256": "60d62d702e55409088436a2fbbf4a92c3b269e779b0be02e5848410704472cf4"
+  },
+  {
+    "path": "Prototype/Shop/8 products.png",
+    "bytes": 1108,
+    "sha256": "99783fc8c610ac159cae251414370f0bf89afbb1c332ce12e89040b368613296"
+  },
+  {
+    "path": "Prototype/Shop/AWNINGS.png",
+    "bytes": 815,
+    "sha256": "c79ac4f34581063d0e98c65d384c5aaef203e163ba56bc3f98c0a3ade2c792c8"
+  },
+  {
+    "path": "Prototype/Shop/About us Contact us Shipping & returns Warranty.png",
+    "bytes": 2933,
+    "sha256": "1b996f6932cb1d671b1de13fd3ef30c72e90121e0017a846266a84f7c6225618"
+  },
+  {
+    "path": "Prototype/Shop/All awnings Residential Commercial Motorized.png",
+    "bytes": 2725,
+    "sha256": "412be10a8e6fc3d30b78c8a98efa7478bba7f1eaebb1533872f1a0a5e5d816e8"
+  },
+  {
+    "path": "Prototype/Shop/Announcement.png",
+    "bytes": 443,
+    "sha256": "a01133338b37646615abd8ebb35025e259154e10b8551f8156338897de819e6f"
+  },
+  {
+    "path": "Prototype/Shop/COMPANY.png",
+    "bytes": 946,
+    "sha256": "339fb4363172c7289507c3f5413528b48957cfb8b4520adcaf933692fbb13d9a"
+  },
+  {
+    "path": "Prototype/Shop/Category.png",
+    "bytes": 1252,
+    "sha256": "a71a9429a04ec818b734f7a0a0a6eb7e37832155f31e3f277598fddbc4ac9b14"
+  },
+  {
+    "path": "Prototype/Shop/Clear filters.png",
+    "bytes": 1210,
+    "sha256": "6892fc43da86edc73e2c4706263c81a90c95c64bafd0d70637a7cd684e034a94"
+  },
+  {
+    "path": "Prototype/Shop/Complimentary shipping on orders over $1,000.png",
+    "bytes": 1764,
+    "sha256": "66a3f12194f51ed539ca543e99dc0b9a1ac050ac95f53166a20089d54612a7f5"
+  },
+  {
+    "path": "Prototype/Shop/Designed for comfort. Built for the outdoors..png",
+    "bytes": 3660,
+    "sha256": "e93415f1997b4d8e9e8f0127eed5cb873dd9b6f6ba1703b178709f5f76691da3"
+  },
+  {
+    "path": "Prototype/Shop/Explore our collection.png",
+    "bytes": 6686,
+    "sha256": "ff05197e139816ab3f6fe20982042c167ac18d5a8678f19744362fc0b1990273"
+  },
+  {
+    "path": "Prototype/Shop/FILTER BY.png",
+    "bytes": 721,
+    "sha256": "cbfacb004e7e3bd17e04e3c2980a32457b5d825f6338d3e5310962e0a96da7ad"
+  },
+  {
+    "path": "Prototype/Shop/Footer.png",
+    "bytes": 2722,
+    "sha256": "6062403bc17588ef15b246f68225c9235e79d395ea21dd136af43c953f8c2ff8"
+  },
+  {
+    "path": "Prototype/Shop/GET IN TOUCH.png",
+    "bytes": 971,
+    "sha256": "0013449e432fd585412094db1c3e4c1ae9b0bcda9628523694d1cd3e2e4c9427"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Cart-1.png",
+    "bytes": 1765,
+    "sha256": "367f0eb839990d2ef2c9a0df0498cc4eaad443eddd026238c531da78edee2871"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Cart-2.png",
+    "bytes": 1765,
+    "sha256": "367f0eb839990d2ef2c9a0df0498cc4eaad443eddd026238c531da78edee2871"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Cart-3.png",
+    "bytes": 1765,
+    "sha256": "367f0eb839990d2ef2c9a0df0498cc4eaad443eddd026238c531da78edee2871"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Cart-4.png",
+    "bytes": 1765,
+    "sha256": "367f0eb839990d2ef2c9a0df0498cc4eaad443eddd026238c531da78edee2871"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Cart-5.png",
+    "bytes": 1765,
+    "sha256": "367f0eb839990d2ef2c9a0df0498cc4eaad443eddd026238c531da78edee2871"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Cart-6.png",
+    "bytes": 1765,
+    "sha256": "367f0eb839990d2ef2c9a0df0498cc4eaad443eddd026238c531da78edee2871"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Cart-7.png",
+    "bytes": 1765,
+    "sha256": "367f0eb839990d2ef2c9a0df0498cc4eaad443eddd026238c531da78edee2871"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Cart.png",
+    "bytes": 1765,
+    "sha256": "367f0eb839990d2ef2c9a0df0498cc4eaad443eddd026238c531da78edee2871"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-1.png",
+    "bytes": 2722,
+    "sha256": "c3576151171a3efc6e210c4f51af4a0155937462adf44d72712b100aedd09a12"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-10.png",
+    "bytes": 222600,
+    "sha256": "8dcce02f76998c5cf80d257d1cd3ed34531ccb29dee748f9dfc21d303d9e19b9"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-11.png",
+    "bytes": 2430,
+    "sha256": "9054a9117d4f3ad86479abdfcdbed57bfe93ca649872271c99dbd8bcfb82b234"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-12.png",
+    "bytes": 217170,
+    "sha256": "382184aa8e19985c91e780f92a33a9dc7bde12a8d2c7a68a7e0775497ebe716f"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-13.png",
+    "bytes": 2677,
+    "sha256": "d32f0ca0521f99779b75129d0124ce94a82b7abadfebc6566e0ad406decab5f3"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-14.png",
+    "bytes": 232241,
+    "sha256": "6ba319a4c32b29dee75fda3a99ac60da280630e64bef0b314447cb55b2d74d3e"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-15.png",
+    "bytes": 2916,
+    "sha256": "70cd8a543d0ac06207f224022e9f987a0623291674d598e573ca0b9c8ae2755b"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-2.png",
+    "bytes": 193976,
+    "sha256": "7d0d4b934215b94a23609ebdf967b33be5775cb06a9bfd6e6c7ae157c8008d36"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-3.png",
+    "bytes": 2709,
+    "sha256": "b90d9f27a1b497017810cf876bb81dfe26eed2954a42e4b00b7dfbe02e0b2425"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-4.png",
+    "bytes": 233193,
+    "sha256": "6e6d7ffc377b9f4c1fa73be4d50fd8765ceaf42c96742f732afb58f557c7523a"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-5.png",
+    "bytes": 2776,
+    "sha256": "08466fe35d2fd889f958934a21ac88ca4b2362931f89c78770d7abe224fc7fd9"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-6.png",
+    "bytes": 223780,
+    "sha256": "72cc5f6d05073d5acea1cfada8e188b5bb6f9e394cea9cd433f4fbd35c58a6a2"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-7.png",
+    "bytes": 3172,
+    "sha256": "15482ddb3f305f007fbae0aed70d2ee12e93d4253f24d5081d7920b5d94b08b3"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-8.png",
+    "bytes": 242424,
+    "sha256": "b25290260f4bbca83a4b49c85ec1d3e5bdc2d9b79111dd213f1c56c2005ce71b"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product-9.png",
+    "bytes": 2829,
+    "sha256": "fc8bf95072db29c72b8b3b463d9e250843f144e30c1e835cd62142af6d327923"
+  },
+  {
+    "path": "Prototype/Shop/Go \u00b7 Product.png",
+    "bytes": 210013,
+    "sha256": "6be5cce3c99efc5ac85722159a4d7bb15e1b8acdb6f49fb4f7496035e5550dee"
+  },
+  {
+    "path": "Prototype/Shop/Home/Shop.png",
+    "bytes": 1105,
+    "sha256": "8c471c2b1fc633d85b2907c35d1e520e06cf088762651a1ac993a7851c965a11"
+  },
+  {
+    "path": "Prototype/Shop/Nav \u00b7 About Us.png",
+    "bytes": 948,
+    "sha256": "7f579ad71b628f4bb62af6a81918d8280dc3a52e04e6f986b651c455cef4b58d"
+  },
+  {
+    "path": "Prototype/Shop/Nav \u00b7 Cart.png",
+    "bytes": 954,
+    "sha256": "b2f85769e8263a1cbd1cffb7d386d82715e62fc04dda5c7ba27323b4201d15a6"
+  },
+  {
+    "path": "Prototype/Shop/Nav \u00b7 Contact Us.png",
+    "bytes": 1144,
+    "sha256": "42c8cdbd968a482d09bb5a5132febbe1ca8e46fd91888c4cb26158f2eb610c84"
+  },
+  {
+    "path": "Prototype/Shop/Nav \u00b7 Home.png",
+    "bytes": 605,
+    "sha256": "710b37253b3cf2a794469ca9289ea27f3b61fbf8712a3eca9eda1a66f855b2fe"
+  },
+  {
+    "path": "Prototype/Shop/Nav \u00b7 Shop.png",
+    "bytes": 747,
+    "sha256": "5b91347837e2a67d81224031949e4669dedda4d0231a6a3772267f348ef90d3a"
+  },
+  {
+    "path": "Prototype/Shop/Navigation.png",
+    "bytes": 814,
+    "sha256": "49ef8afb002dc8e86b4d97010f5f4dedf5555c8037d3588dc748a42ce5561ce3"
+  },
+  {
+    "path": "Prototype/Shop/Price range.png",
+    "bytes": 1210,
+    "sha256": "75852e68c01d8e1206747eb8e843b8152295f2d5d116e029878704ccb10c3b93"
+  },
+  {
+    "path": "Prototype/Shop/Privacy Policy Terms.png",
+    "bytes": 1528,
+    "sha256": "81059af6cb3b2b2f7c83e38f6358cc3d262e27e220f0e208c33bdd59fea06f3c"
+  },
+  {
+    "path": "Prototype/Shop/Rectangle-1.png",
+    "bytes": 164,
+    "sha256": "662f2c35ad66bdda30a8708aa9a05ddfa3631af5c45dcd80494a79998e47b8b3"
+  },
+  {
+    "path": "Prototype/Shop/Rectangle-2.png",
+    "bytes": 164,
+    "sha256": "662f2c35ad66bdda30a8708aa9a05ddfa3631af5c45dcd80494a79998e47b8b3"
+  },
+  {
+    "path": "Prototype/Shop/Rectangle.png",
+    "bytes": 166,
+    "sha256": "50183bd39596f2cb084583c40b88edf8741c09de5f662f3108c8a2dd56504ef6"
+  },
+  {
+    "path": "Prototype/Shop/SHADECRAFT-1.png",
+    "bytes": 1430,
+    "sha256": "c62599caaa647e2004be8535667e64ffb4fcb106af4ccc1140e2650a7643f3e0"
+  },
+  {
+    "path": "Prototype/Shop/SHADECRAFT.png",
+    "bytes": 1997,
+    "sha256": "b90889218f17b834186bed2919518229f1ca9c0e05877021ec3a93e551a31e74"
+  },
+  {
+    "path": "Prototype/Shop/SHOP.png",
+    "bytes": 618,
+    "sha256": "f386b804bc158706c2f96203c3dc3b059089c4b19b0682ecea95fa240b3858f5"
+  },
+  {
+    "path": "Prototype/Shop/Search awnings \u2315.png",
+    "bytes": 1628,
+    "sha256": "9b2919db06d28f4f052272dcdab2f3154aaec1d80215d120ee6351db5581cabf"
+  },
+  {
+    "path": "Prototype/Shop/Search field.png",
+    "bytes": 310,
+    "sha256": "6a811b435bfff1a25b033df1d003f21550bb38b5a371383911250e347921378f"
+  },
+  {
+    "path": "Prototype/Shop/Search products.png",
+    "bytes": 1545,
+    "sha256": "72278c71c2c8058c860b486e391b33fa923ba2e92004a7d3c8eb71f7f996c567"
+  },
+  {
+    "path": "Prototype/Shop/Search.png",
+    "bytes": 495,
+    "sha256": "13ec9410ef37a94ba496c3e7dd52e9bc6b0322194b9fdc714e44b1d1c5de88ca"
+  },
+  {
+    "path": "Prototype/Shop/Sort by_ Featured \u2304.png",
+    "bytes": 1702,
+    "sha256": "2162ad2d6886780361e027468efe6460d6c4c82fc1d2e0e360b84d4ae7e12461"
+  },
+  {
+    "path": "Prototype/Shop/Thoughtfully designed shade for the spaces you love..png",
+    "bytes": 4505,
+    "sha256": "26ba83ee0fe5048652e6353fbabf335eea1b2f179678d6c5bbba6163b7e43eca"
+  },
+  {
+    "path": "Prototype/Shop/support@shadecraft.example (800) 555-0142 Mon\u2013Fri, 9am\u20135pm ET.png",
+    "bytes": 3853,
+    "sha256": "99c4cd5aa6575bb5bec64246644c8e5733ffcc7a42e5e191cfcbc51665739046"
+  },
+  {
+    "path": "Prototype/Shop/\u00a9 2026 ShadeCraft Awnings.png",
+    "bytes": 2266,
+    "sha256": "51d79400f141146e5ea6d0eed41bdce91c2fcc499723f6fc35356a351073246f"
+  },
+  {
+    "path": "Prototype/Shop/\u2302.png",
+    "bytes": 463,
+    "sha256": "42160c7f62bae89969095080b63bee9aef2222b90821456536c6e4ed74b46357"
+  },
+  {
+    "path": "Prototype/Shop/\u25a1 Residential \u25a1 Commercial \u25a1 Motorized.png",
+    "bytes": 3098,
+    "sha256": "7d6753b9d137726421a3a4a051bc0c51d6a9dd59f9ad80eb3a5174d4270c0642"
+  },
+  {
+    "path": "Prototype/Shop/\u25cb In stock only.png",
+    "bytes": 1507,
+    "sha256": "8658b4478d1ffd9759a2147d6ef32fec322fa174cb87f02cc4aabd0b6aa0c730"
+  },
+  {
+    "path": "Prototype/checkout_mobile/$1,017.48.png",
+    "bytes": 1098,
+    "sha256": "91f115e443a545a52691c1e09fd65be963f34a704d127186c5f381354e710ad1"
+  },
+  {
+    "path": "Prototype/checkout_mobile/1 Information 2 Shipping 3 Payment 4 Review.png",
+    "bytes": 2528,
+    "sha256": "a837d14c809d4cfc23e3fa17b8a85618ffad94ddb288884d36b365889f0b9cfa"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Cart.png",
+    "bytes": 533,
+    "sha256": "c850e7f3c54e775acefcce5153771b6ab9cb8b6a669d5c29cff4161dd6bf2308"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Customer information.png",
+    "bytes": 5143,
+    "sha256": "879b18d9ae6fdbb8cec596a6fce53c7d02352f264bb5bd04778ef1919e9f6cf1"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Email address _.png",
+    "bytes": 1261,
+    "sha256": "b867c09bca5387ee569e23e1c46bb80dc133b5819e13dacd53af83e9a81409b8"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Email address field.png",
+    "bytes": 338,
+    "sha256": "d64fa4f586828a9017938fa8d7f821fb2225b1f68bb2bdc4a072513d06055d4c"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Expandable order summary.png",
+    "bytes": 353,
+    "sha256": "dfa5a8dadf7d2ffb1588e91840df49a45b470779cfe2057629ee422ea04c9c4f"
+  },
+  {
+    "path": "Prototype/checkout_mobile/First name _.png",
+    "bytes": 941,
+    "sha256": "b102a63d6f32fe422a3020bd5c0444c480be373883977221f1b1ad939469d823"
+  },
+  {
+    "path": "Prototype/checkout_mobile/First name field.png",
+    "bytes": 338,
+    "sha256": "d64fa4f586828a9017938fa8d7f821fb2225b1f68bb2bdc4a072513d06055d4c"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Go \u00b7 Shipping.png",
+    "bytes": 2272,
+    "sha256": "deedad6927c47eb7339eb341cddc34c7fd3fbcc8e81f1c11c2c059ba019acbf8"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Last name _.png",
+    "bytes": 926,
+    "sha256": "48fcbb29991f8a2efaf8917116eb73fd8b0f856d70b41a2ecd0777877920c283"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Last name field.png",
+    "bytes": 338,
+    "sha256": "d64fa4f586828a9017938fa8d7f821fb2225b1f68bb2bdc4a072513d06055d4c"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Let\u2019s start with your contact details..png",
+    "bytes": 2680,
+    "sha256": "1c7100c11ea07a22e7651163fc990fbe04b3c8b6c9681631ed5e293f18e249d9"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Mobile checkout header.png",
+    "bytes": 379,
+    "sha256": "577e54bfe391b273bc535dd7d35110b10905476377f743419de8d82e5155e218"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Phone number _.png",
+    "bytes": 1165,
+    "sha256": "bad058d87db1cddfd5a36aa278aac9bb2457450f174a27c0a7c37c68089c6b6f"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Phone number field.png",
+    "bytes": 338,
+    "sha256": "d64fa4f586828a9017938fa8d7f821fb2225b1f68bb2bdc4a072513d06055d4c"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Secure, simulated checkout.png",
+    "bytes": 1833,
+    "sha256": "0d65df78dc612f27552878e469cc08acf02e8179ce3ae972dde971e847454620"
+  },
+  {
+    "path": "Prototype/checkout_mobile/Show order summary \u2304.png",
+    "bytes": 2006,
+    "sha256": "1365ce502af98222db22b2e0cee5953aa011328690d2f25ee7511f206991f707"
+  },
+  {
+    "path": "Prototype/checkout_mobile/\u2302 SHADECRAFT.png",
+    "bytes": 1750,
+    "sha256": "4e4fb148a8f3bab7888b36708686509bf32866982147367a02d242bae03b7dd7"
+  },
+  {
+    "path": "START-HERE.md",
+    "bytes": 1517,
+    "sha256": "1c6c52a4248c98e81ad8aab54bd5deaf9d795c9fd94630b68872d05bcfccaa03"
+  },
+  {
+    "path": "docs/orchestration.json",
+    "bytes": 2130,
+    "sha256": "37117c878bad2cad2743d8419bf56bed6db8e49c8dcf703847ed7edb966aee0f"
+  },
+  {
+    "path": "tools/loop.py",
+    "bytes": 4130,
+    "sha256": "dfac6dff5b0a78f4797fa8d4ffa0976935aa7304ea8c3a1df466395ca32e376f"
+  },
+  {
+    "path": "tools/test_loop.py",
+    "bytes": 1741,
+    "sha256": "708e8a5e162521522027f987a8c5b03e1a3c77200d9c4de84f74e00e637040b0"
+  }
+]
