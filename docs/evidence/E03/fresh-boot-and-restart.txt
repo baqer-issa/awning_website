@@ -1,0 +1,24 @@
+=== FRESH STACK PS ===
+NAME                            IMAGE                         COMMAND                  SERVICE     CREATED          STATUS                    PORTS
+sc_fresh_20261213-db-1          mysql:8.4                     "docker-entrypoint.s…"   db          33 seconds ago   Up 32 seconds (healthy)   3306/tcp, 33060/tcp
+sc_fresh_20261213-frontend-1    sc_fresh_20261213-frontend    "/docker-entrypoint.…"   frontend    33 seconds ago   Up 32 seconds (healthy)   80/tcp
+sc_fresh_20261213-gateway-1     sc_fresh_20261213-gateway     "nginx -g 'daemon of…"   gateway     33 seconds ago   Up 5 seconds (healthy)    127.0.0.1:18081->80/tcp
+sc_fresh_20261213-inventory-1   sc_fresh_20261213-inventory   "uvicorn app.main:ap…"   inventory   33 seconds ago   Up 17 seconds (healthy)   8000/tcp
+sc_fresh_20261213-orders-1      sc_fresh_20261213-orders      "uvicorn app.main:ap…"   orders      33 seconds ago   Up 11 seconds (healthy)   8000/tcp
+=== PRE-PURCHASE CHECK ===
+PRODUCT_COUNT: 8
+P8_BEFORE: 1
+ORDER_STATUS: 201 CONF: SC-A15FB6C977D9 TOTAL: 2042.49
+=== RESTARTING FRESH STACK ===
+=== POST-RESTART CHECK ===
+NAME                            IMAGE                         COMMAND                  SERVICE     CREATED          STATUS                            PORTS
+sc_fresh_20261213-db-1          mysql:8.4                     "docker-entrypoint.s…"   db          37 seconds ago   Up 2 seconds (health: starting)   3306/tcp, 33060/tcp
+sc_fresh_20261213-frontend-1    sc_fresh_20261213-frontend    "/docker-entrypoint.…"   frontend    37 seconds ago   Up 3 seconds (health: starting)   80/tcp
+sc_fresh_20261213-gateway-1     sc_fresh_20261213-gateway     "nginx -g 'daemon of…"   gateway     37 seconds ago   Up 3 seconds (health: starting)   127.0.0.1:18081->80/tcp
+sc_fresh_20261213-inventory-1   sc_fresh_20261213-inventory   "uvicorn app.main:ap…"   inventory   37 seconds ago   Up 3 seconds (health: starting)   8000/tcp
+sc_fresh_20261213-orders-1      sc_fresh_20261213-orders      "uvicorn app.main:ap…"   orders      37 seconds ago   Up 3 seconds (health: starting)   8000/tcp
+P8_AFTER_RESTART: 0
+confirmation_number	status	total
+SC-A15FB6C977D9	CONFIRMED	2042.49
+id	available_quantity
+8	0

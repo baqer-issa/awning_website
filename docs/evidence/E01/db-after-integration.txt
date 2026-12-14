@@ -1,0 +1,18 @@
+tbl	cnt
+customers	2
+orders	2
+order_items	2
+shipping_info	2
+payments	2
+id	name	price	available_quantity
+1	Retractable Patio Awning	899.99	11
+2	Motorized Luxury Awning	1499.99	8
+3	Window Canopy Awning	249.99	24
+4	Commercial Storefront Awning	1199.99	6
+5	Freestanding Garden Awning	649.99	15
+6	Door Entrance Awning	189.99	20
+7	Vertical Privacy Awning	349.99	10
+8	Pergola Retractable Canopy	1899.99	0
+id	confirmation_number	status	subtotal	shipping_cost	tax	total
+2	SC-98635BA66DBD	CONFIRMED	249.99	49.99	18.75	318.73
+3	SC-D35524EC7BA3	CONFIRMED	1899.99	0.00	142.50	2042.49
