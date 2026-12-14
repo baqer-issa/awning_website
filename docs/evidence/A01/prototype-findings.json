@@ -1,0 +1,112 @@
+{
+  "count": 678,
+  "all_opened": true,
+  "full_page_compositions": false,
+  "widths": [
+    1440,
+    390
+  ],
+  "palette": {
+    "green": "#183D32",
+    "ivory": "#F8F6F1",
+    "sand": "#E8DFD0",
+    "hero_overlay": "rgba(16,26,21,.38)"
+  },
+  "font_observation": "Bold high contrast serif headings, clean sans body/navigation; original font family not embedded or confirmed. Georgia + Arial acceptable provisional match pending screenshots.",
+  "layout": {
+    "desktop_container": 1280,
+    "desktop_header": [
+      36,
+      84
+    ],
+    "desktop_hero_height": 650,
+    "mobile_header": [
+      30,
+      64
+    ],
+    "mobile_hero_height": 520,
+    "mobile_container": 342,
+    "checkout_form_width": 620,
+    "checkout_summary_width": 460,
+    "desktop_cart_drawer_width": 480,
+    "shop_sidebar_width": 220,
+    "shop_card_image": [
+      310,
+      280
+    ],
+    "home_card_image": [
+      300,
+      270
+    ]
+  },
+  "products": [
+    {
+      "name": "Retractable Patio Awning",
+      "price": "899.99",
+      "stock": 12,
+      "source": "Prototype/Shop/Go \u00b7 Product.png",
+      "proposed_asset": "/assets/product-1.png"
+    },
+    {
+      "name": "Motorized Luxury Awning",
+      "price": "1499.99",
+      "stock": 8,
+      "source": "Prototype/Shop/Go \u00b7 Product-2.png",
+      "proposed_asset": "/assets/product-2.png"
+    },
+    {
+      "name": "Window Canopy Awning",
+      "price": "249.99",
+      "stock": 25,
+      "source": "Prototype/Shop/Go \u00b7 Product-4.png",
+      "proposed_asset": "/assets/product-3.png"
+    },
+    {
+      "name": "Commercial Storefront Awning",
+      "price": "1199.99",
+      "stock": 6,
+      "source": "Prototype/Shop/Go \u00b7 Product-6.png",
+      "proposed_asset": "/assets/product-4.png"
+    },
+    {
+      "name": "Freestanding Garden Awning",
+      "price": "649.99",
+      "stock": 15,
+      "source": "Prototype/Shop/Go \u00b7 Product-8.png",
+      "proposed_asset": "/assets/product-5.png"
+    },
+    {
+      "name": "Door Entrance Awning",
+      "price": "189.99",
+      "stock": 20,
+      "source": "Prototype/Shop/Go \u00b7 Product-10.png",
+      "proposed_asset": "/assets/product-6.png"
+    },
+    {
+      "name": "Vertical Privacy Awning",
+      "price": "349.99",
+      "stock": 10,
+      "source": "Prototype/Shop/Go \u00b7 Product-12.png",
+      "proposed_asset": "/assets/product-7.png"
+    },
+    {
+      "name": "Pergola Retractable Canopy",
+      "price": "1899.99",
+      "stock": 4,
+      "source": "Prototype/Shop/Go \u00b7 Product-14.png",
+      "proposed_asset": "/assets/product-8.png"
+    }
+  ],
+  "missing_evidence": [
+    "No complete page PNGs or layer coordinates; visual comparisons must compare individual components/assets and documented inferred layout.",
+    "No exact font metadata.",
+    "Only Home, menu and information checkout have explicit mobile layers.",
+    "No browser implementation screenshots yet."
+  ],
+  "departures": [
+    "Shipping copy says over $1,000, but binding contract is $1,000 or more; update copy to inclusive.",
+    "Contact success says message received/team will reply; replace with explicitly simulated message, no message sent.",
+    "Do not render sample confirmation number or personal fields as real order data.",
+    "Mock payment choices observed: Demo Visa 4242, Demo Mastercard 5555, Demo Discover 1111. No real payment fields needed."
+  ]
+}
