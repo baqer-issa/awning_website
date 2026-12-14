@@ -1,0 +1,48 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.15, pytest-8.3.5, pluggy-1.7.0 -- /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/inventory-service/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/inventory-service
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 31 items
+
+tests/test_api.py::test_known_product PASSED                             [  3%]
+tests/test_api.py::test_unknown_product PASSED                           [  6%]
+tests/test_api.py::test_name_search_and_empty_results PASSED             [  9%]
+tests/test_api.py::test_decimal_and_json_serialization PASSED            [ 12%]
+tests/test_api.py::test_health_and_database_outage PASSED                [ 16%]
+tests/test_api.py::test_malformed_id_and_unknown_route PASSED            [ 19%]
+tests/test_api.py::test_queries_are_parameterized_and_read_only PASSED   [ 22%]
+tests/test_api.py::test_inventory_check_all_available PASSED             [ 25%]
+tests/test_api.py::test_inventory_check_mixed_cart_shortages_sorted PASSED [ 29%]
+tests/test_api.py::test_inventory_check_aggregates_duplicates PASSED     [ 32%]
+tests/test_api.py::test_inventory_check_duplicate_max_quantity_boundary PASSED [ 35%]
+tests/test_api.py::test_inventory_check_missing_products_404 PASSED      [ 38%]
+tests/test_api.py::test_inventory_check_validation_errors[payload0] PASSED [ 41%]
+tests/test_api.py::test_inventory_check_validation_errors[payload1] PASSED [ 45%]
+tests/test_api.py::test_inventory_check_validation_errors[payload2] PASSED [ 48%]
+tests/test_api.py::test_inventory_check_validation_errors[payload3] PASSED [ 51%]
+tests/test_api.py::test_inventory_check_validation_errors[payload4] PASSED [ 54%]
+tests/test_api.py::test_inventory_check_validation_errors[payload5] PASSED [ 58%]
+tests/test_api.py::test_inventory_check_validation_errors[payload6] PASSED [ 61%]
+tests/test_api.py::test_inventory_check_validation_errors[payload7] PASSED [ 64%]
+tests/test_api.py::test_inventory_check_validation_errors[payload8] PASSED [ 67%]
+tests/test_api.py::test_inventory_check_validation_errors[payload9] PASSED [ 70%]
+tests/test_api.py::test_inventory_check_validation_errors[payload10] PASSED [ 74%]
+tests/test_api.py::test_inventory_check_validation_errors[payload11] PASSED [ 77%]
+tests/test_api.py::test_inventory_check_validation_errors[payload12] PASSED [ 80%]
+tests/test_api.py::test_inventory_check_validation_errors[payload13] PASSED [ 83%]
+tests/test_api.py::test_inventory_check_validation_errors[payload14] PASSED [ 87%]
+tests/test_api.py::test_inventory_check_validation_errors[payload15] PASSED [ 90%]
+tests/test_api.py::test_inventory_check_validation_errors[payload16] PASSED [ 93%]
+tests/test_api.py::test_inventory_check_database_outage_503 PASSED       [ 96%]
+tests/test_api.py::test_get_stock_by_ids_is_parameterized_batch_read_only PASSED [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/starlette/testclient.py:37
+  /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/inventory-service/.venv/lib/python3.12/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 31 passed, 1 warning in 0.54s =========================

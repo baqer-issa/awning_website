@@ -1,0 +1,14 @@
+B01 Inventory worker checks — 2026-12-13
+Files: backend/inventory-service/{Dockerfile,.dockerignore,requirements.txt,requirements-test.txt,pytest.ini,app/__init__.py,app/database.py,app/main.py,tests/test_api.py}
+
+Environment: CPython 3.12.15 isolated backend/inventory-service/.venv.
+uv default cache read-only: exit 2. Reconfigured UV_CACHE_DIR=/tmp/shadecraft-uv-cache.
+Dependency download sandbox DNS failure: exit 2. Retried with approved escalation: exit 0.
+Initial pytest from root: exit 2, missing app module. Added service pytest.ini with pythonpath=.
+Sandbox TestClient run stalled without output; no result claimed.
+Escalated command: timeout 30 backend/inventory-service/.venv/bin/python -m pytest backend/inventory-service/tests -q
+Observed: 7 passed, 1 warning in 0.37s; exit 0.
+Warning: upstream Starlette anyio.abc.BlockingPortal deprecation.
+Tests cover known/unknown product, trimmed search/empty list, decimal and JSON serialization, DB health/outage, malformed path/JSON 404, parameterized read-only SQL with literal SQL injection search input.
+Actual MySQL and container acceptance are pending master integration; mocks do not establish database acceptance.
+B02 intentionally deferred pending master assignment.
