@@ -1,0 +1,114 @@
+{
+  "target_product_id": 8,
+  "rollback_test": {
+    "before": {
+      "counts": {
+        "customers": 0,
+        "orders": 0,
+        "order_items": 0,
+        "shipping_info": 0,
+        "payments": 0
+      },
+      "product": {
+        "id": 8,
+        "name": "Pergola Retractable Canopy",
+        "available_quantity": 1
+      }
+    },
+    "after": {
+      "counts": {
+        "customers": 0,
+        "orders": 0,
+        "order_items": 0,
+        "shipping_info": 0,
+        "payments": 0
+      },
+      "product": {
+        "id": 8,
+        "name": "Pergola Retractable Canopy",
+        "available_quantity": 1
+      }
+    },
+    "status_code": 500,
+    "body": {
+      "code": "INTERNAL_ERROR",
+      "message": "The request could not be completed."
+    },
+    "passed": true
+  },
+  "contention_test": {
+    "before": {
+      "counts": {
+        "customers": 0,
+        "orders": 0,
+        "order_items": 0,
+        "shipping_info": 0,
+        "payments": 0
+      },
+      "product": {
+        "id": 8,
+        "name": "Pergola Retractable Canopy",
+        "available_quantity": 1
+      }
+    },
+    "after": {
+      "counts": {
+        "customers": 1,
+        "orders": 1,
+        "order_items": 1,
+        "shipping_info": 1,
+        "payments": 1
+      },
+      "product": {
+        "id": 8,
+        "name": "Pergola Retractable Canopy",
+        "available_quantity": 0
+      }
+    },
+    "statuses_sorted": [
+      201,
+      409
+    ],
+    "outcomes": [
+      {
+        "email": "race-buyer-1@example.test",
+        "status_code": 409,
+        "body": {
+          "code": "INSUFFICIENT_STOCK",
+          "message": "Some items are no longer available.",
+          "details": {
+            "shortages": [
+              {
+                "product_id": 8,
+                "requested": 1,
+                "available": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "email": "race-buyer-2@example.test",
+        "status_code": 201,
+        "body": {
+          "lines": [
+            {
+              "product_id": 8,
+              "name": "Pergola Retractable Canopy",
+              "quantity": 1,
+              "unit_price": "1899.99",
+              "line_total": "1899.99"
+            }
+          ],
+          "subtotal": "1899.99",
+          "shipping_cost": "0.00",
+          "tax": "142.50",
+          "total": "2042.49",
+          "confirmation_number": "SC-9D4FCD22A781",
+          "payment_reference": "PAY-B7E53AC2498E"
+        }
+      }
+    ],
+    "passed": true
+  }
+}
