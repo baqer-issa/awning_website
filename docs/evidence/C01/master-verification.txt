@@ -1,0 +1,5 @@
+# C01 Master Verification
+- Files reviewed: backend/order-service/Dockerfile, requirements.txt, requirements-test.txt, app/db.py, app/models.py, app/main.py, tests/test_validation.py.
+- Command: `cd backend/order-service && .venv/bin/pytest -q`
+- Exit code: 0
+- Observed: 26 passed in 0.48s. Verified strict int/string/email/phone/country validation, extra field rejection, duplicate product ID normalization and sorting, normalized max 999 enforcement, allowlisted payment methods (DEMO_VISA, DEMO_MASTERCARD, DEMO_DISCOVER), safe 422/404/503 envelopes with no secret or input leakage.

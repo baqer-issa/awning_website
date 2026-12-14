@@ -1,0 +1,57 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.15, pytest-8.3.5, pluggy-1.7.0 -- /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/order-service/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/order-service
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 40 items
+
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[100.00-49.99-7.50-157.49] PASSED [  2%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[1000.00-0.00-75.00-1075.00] PASSED [  5%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[899.99-49.99-67.50-1017.48] PASSED [  7%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[999.99-49.99-75.00-1124.98] PASSED [ 10%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[0.06-49.99-0.00-50.05] PASSED [ 12%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[0.07-49.99-0.01-50.07] PASSED [ 15%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[0.20-49.99-0.02-50.21] PASSED [ 17%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[0.60-49.99-0.05-50.64] PASSED [ 20%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[1.33-49.99-0.10-51.42] PASSED [ 22%]
+tests/test_pricing_and_quote.py::test_calculate_pricing_two_products_decimal_strings PASSED [ 25%]
+tests/test_pricing_and_quote.py::test_quote_endpoint_two_products_with_duplicate_aggregation_and_read_only_sql PASSED [ 27%]
+tests/test_pricing_and_quote.py::test_quote_endpoint_contract_examples PASSED [ 30%]
+tests/test_pricing_and_quote.py::test_quote_missing_products_returns_404_sorted PASSED [ 32%]
+tests/test_pricing_and_quote.py::test_quote_db_outage_returns_503_without_leaking_details PASSED [ 35%]
+tests/test_validation.py::test_invalid_quantities[0] PASSED              [ 37%]
+tests/test_validation.py::test_invalid_quantities[-1] PASSED             [ 40%]
+tests/test_validation.py::test_invalid_quantities[1.5] PASSED            [ 42%]
+tests/test_validation.py::test_invalid_quantities[True] PASSED           [ 45%]
+tests/test_validation.py::test_invalid_quantities[2] PASSED              [ 47%]
+tests/test_validation.py::test_invalid_quantities[1000] PASSED           [ 50%]
+tests/test_validation.py::test_invalid_carts[items0] PASSED              [ 52%]
+tests/test_validation.py::test_invalid_carts[items1] PASSED              [ 55%]
+tests/test_validation.py::test_invalid_carts[items2] PASSED              [ 57%]
+tests/test_validation.py::test_invalid_carts[items3] PASSED              [ 60%]
+tests/test_validation.py::test_invalid_carts[items4] PASSED              [ 62%]
+tests/test_validation.py::test_invalid_carts[items5] PASSED              [ 65%]
+tests/test_validation.py::test_duplicates_normalized_and_sorted PASSED   [ 67%]
+tests/test_validation.py::test_invalid_customer_and_address[customer-email-not-an-email] PASSED [ 70%]
+tests/test_validation.py::test_invalid_customer_and_address[customer-first_name-  ] PASSED [ 72%]
+tests/test_validation.py::test_invalid_customer_and_address[customer-phone-123] PASSED [ 75%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-address- ] PASSED [ 77%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-city-] PASSED [ 80%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-state- ] PASSED [ 82%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-zip_code-1] PASSED [ 85%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-country-us] PASSED [ 87%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-country-USA] PASSED [ 90%]
+tests/test_validation.py::test_unknown_payment_and_extra_fields PASSED   [ 92%]
+tests/test_validation.py::test_whitespace_and_all_payment_methods PASSED [ 95%]
+tests/test_validation.py::test_invalid_quote_and_unknown_route PASSED    [ 97%]
+tests/test_validation.py::test_health_database_outage_is_safe PASSED     [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/starlette/testclient.py:37
+  /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/order-service/.venv/lib/python3.12/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 40 passed, 1 warning in 0.32s =========================
