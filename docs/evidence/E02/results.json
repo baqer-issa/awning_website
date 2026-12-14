@@ -1,0 +1,51 @@
+{
+  "routes": {
+    "home_1440": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "home_390": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "shop_1440": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "shop_390": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "product8_1440": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "product8_390": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "about_1440": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "about_390": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "contact_1440": {
+      "overflow": false,
+      "brokenImgs": 0
+    },
+    "contact_390": {
+      "overflow": false,
+      "brokenImgs": 0
+    }
+  },
+  "twoTab": {
+    "tab1Confirmation": "SC-94FFD42D7DBA",
+    "tab2Rejected409": true,
+    "tab2CartPreserved": true,
+    "product8StockAfter": 0
+  },
+  "errors": []
+}

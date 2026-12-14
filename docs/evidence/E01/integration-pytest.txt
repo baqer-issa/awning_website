@@ -1,0 +1,39 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.15, pytest-8.3.5, pluggy-1.7.0 -- /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/order-service/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/baqer/Downloads/ShadeCraft-Orchestrator
+plugins: anyio-4.16.0
+collecting ... collected 30 items
+
+tests/integration/test_shadecraft_integration.py::test_01_gateway_health_returns_200_json PASSED [  3%]
+tests/integration/test_shadecraft_integration.py::test_02_spa_routes_return_200_html[/] PASSED [  6%]
+tests/integration/test_shadecraft_integration.py::test_02_spa_routes_return_200_html[/shop] PASSED [ 10%]
+tests/integration/test_shadecraft_integration.py::test_03_unknown_api_routes_return_404_json_never_html[/api/unknown] PASSED [ 13%]
+tests/integration/test_shadecraft_integration.py::test_03_unknown_api_routes_return_404_json_never_html[/api/orders/unknown] PASSED [ 16%]
+tests/integration/test_shadecraft_integration.py::test_04_list_products_returns_seeded_catalog_with_valid_schema PASSED [ 20%]
+tests/integration/test_shadecraft_integration.py::test_05_get_product_by_id_and_missing_id_404 PASSED [ 23%]
+tests/integration/test_shadecraft_integration.py::test_06_search_products_by_partial_name_case_insensitive PASSED [ 26%]
+tests/integration/test_shadecraft_integration.py::test_07_inventory_check_available_mixed_duplicate_and_no_writes PASSED [ 30%]
+tests/integration/test_shadecraft_integration.py::test_08_inventory_check_rejects_invalid_payloads_with_422[bad_payload0] PASSED [ 33%]
+tests/integration/test_shadecraft_integration.py::test_08_inventory_check_rejects_invalid_payloads_with_422[bad_payload1] PASSED [ 36%]
+tests/integration/test_shadecraft_integration.py::test_08_inventory_check_rejects_invalid_payloads_with_422[bad_payload2] PASSED [ 40%]
+tests/integration/test_shadecraft_integration.py::test_08_inventory_check_rejects_invalid_payloads_with_422[bad_payload3] PASSED [ 43%]
+tests/integration/test_shadecraft_integration.py::test_08_inventory_check_rejects_invalid_payloads_with_422[bad_payload4] PASSED [ 46%]
+tests/integration/test_shadecraft_integration.py::test_08_inventory_check_rejects_invalid_payloads_with_422[bad_payload5] PASSED [ 50%]
+tests/integration/test_shadecraft_integration.py::test_08_inventory_check_rejects_invalid_payloads_with_422[bad_payload6] PASSED [ 53%]
+tests/integration/test_shadecraft_integration.py::test_09_quote_below_and_above_shipping_threshold_and_duplicate_aggregation PASSED [ 56%]
+tests/integration/test_shadecraft_integration.py::test_10_quote_rejects_extra_fields_and_missing_products PASSED [ 60%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>0] PASSED [ 63%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>1] PASSED [ 66%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>2] PASSED [ 70%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>3] PASSED [ 73%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>4] PASSED [ 76%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>5] PASSED [ 80%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>6] PASSED [ 83%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>7] PASSED [ 86%]
+tests/integration/test_shadecraft_integration.py::test_11_orders_validation_rejects_malformed_requests_with_422[<lambda>8] PASSED [ 90%]
+tests/integration/test_shadecraft_integration.py::test_12_successful_checkout_returns_201_and_decrements_stock_once PASSED [ 93%]
+tests/integration/test_shadecraft_integration.py::test_13_insufficient_stock_returns_409_and_leaves_stock_unchanged PASSED [ 96%]
+tests/integration/test_shadecraft_integration.py::test_14_concurrent_final_unit_checkout_produces_exactly_one_sale PASSED [100%]
+
+============================== 30 passed in 0.23s ==============================
