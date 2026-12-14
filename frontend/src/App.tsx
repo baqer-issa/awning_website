@@ -48,8 +48,8 @@ export default function App() {
           <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/cart" element={<Placeholder title="Your cart" />} />
-          <Route path="/checkout" element={<Placeholder title="Checkout" />} />
+          <Route path="/cart" element={<Cart />} />
+          <Route path="/checkout" element={<Checkout />} />
           <Route path="*" element={<Placeholder title="Page not found" />} />
         </Routes>
       </main>
