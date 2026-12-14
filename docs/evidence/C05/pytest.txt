@@ -1,0 +1,84 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.15, pytest-8.3.5, pluggy-1.7.0 -- /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/order-service/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/order-service
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 67 items
+
+tests/test_checkout.py::test_checkout_success_inserts_all_records_decrements_stock_and_commits_once PASSED [  1%]
+tests/test_checkout.py::test_checkout_locks_ascending_for_update_with_no_network_calls_after_db_connect PASSED [  2%]
+tests/test_checkout.py::test_checkout_stock_race_between_precheck_and_lock_rolls_back_and_returns_409 PASSED [  4%]
+tests/test_checkout.py::test_checkout_missing_product_at_lock_time_rolls_back_and_returns_404 PASSED [  5%]
+tests/test_checkout.py::test_checkout_guarded_update_rowcount_mismatch_rolls_back_and_returns_409 PASSED [  7%]
+tests/test_checkout.py::test_checkout_db_error_mid_transaction_rolls_back_and_returns_safe_503 PASSED [  8%]
+tests/test_checkout.py::test_checkout_unexpected_error_in_after_first_write_hook_rolls_back_and_returns_safe_500 PASSED [ 10%]
+tests/test_precheck.py::test_precheck_shortage_returns_409_and_never_opens_db PASSED [ 11%]
+tests/test_precheck.py::test_precheck_missing_product_returns_404_sorted_and_never_opens_db PASSED [ 13%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[timeout_error] PASSED [ 14%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[socket_timeout] PASSED [ 16%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[connection_refused] PASSED [ 17%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[http_503] PASSED [ 19%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[http_500] PASSED [ 20%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[http_404_non_product] PASSED [ 22%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[malformed_json] PASSED [ 23%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[unexpected_payload_shape] PASSED [ 25%]
+tests/test_precheck.py::test_precheck_dependency_failures_return_503_without_leaks_or_db_access[non_200_status] PASSED [ 26%]
+tests/test_precheck.py::test_precheck_passes_bounded_timeout_and_normalized_items PASSED [ 28%]
+tests/test_precheck.py::test_precheck_default_timeout_and_base_url PASSED [ 29%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[100.00-49.99-7.50-157.49] PASSED [ 31%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[1000.00-0.00-75.00-1075.00] PASSED [ 32%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[899.99-49.99-67.50-1017.48] PASSED [ 34%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[999.99-49.99-75.00-1124.98] PASSED [ 35%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[0.06-49.99-0.00-50.05] PASSED [ 37%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[0.07-49.99-0.01-50.07] PASSED [ 38%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[0.20-49.99-0.02-50.21] PASSED [ 40%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[0.60-49.99-0.05-50.64] PASSED [ 41%]
+tests/test_pricing_and_quote.py::test_calculate_totals_contract_and_rounding[1.33-49.99-0.10-51.42] PASSED [ 43%]
+tests/test_pricing_and_quote.py::test_calculate_pricing_two_products_decimal_strings PASSED [ 44%]
+tests/test_pricing_and_quote.py::test_quote_endpoint_two_products_with_duplicate_aggregation_and_read_only_sql PASSED [ 46%]
+tests/test_pricing_and_quote.py::test_quote_endpoint_contract_examples PASSED [ 47%]
+tests/test_pricing_and_quote.py::test_quote_missing_products_returns_404_sorted PASSED [ 49%]
+tests/test_pricing_and_quote.py::test_quote_db_outage_returns_503_without_leaking_details PASSED [ 50%]
+tests/test_rollback_and_contention.py::test_simultaneous_checkout_for_final_unit_produces_exact_one_sale_and_one_409 PASSED [ 52%]
+tests/test_rollback_and_contention.py::test_injected_failure_after_first_write_rolls_back_all_tables_and_preserves_stock PASSED [ 53%]
+tests/test_rollback_and_contention.py::test_mysql_deadlock_and_lock_wait_timeout_roll_back_and_return_safe_503[1213-Deadlock found when trying to get lock; try restarting transaction-SELECT ] PASSED [ 55%]
+tests/test_rollback_and_contention.py::test_mysql_deadlock_and_lock_wait_timeout_roll_back_and_return_safe_503[1213-Deadlock found when trying to get lock; try restarting transaction-INSERT INTO ORDERS ] PASSED [ 56%]
+tests/test_rollback_and_contention.py::test_mysql_deadlock_and_lock_wait_timeout_roll_back_and_return_safe_503[1205-Lock wait timeout exceeded; try restarting transaction-SELECT ] PASSED [ 58%]
+tests/test_rollback_and_contention.py::test_mysql_deadlock_and_lock_wait_timeout_roll_back_and_return_safe_503[1205-Lock wait timeout exceeded; try restarting transaction-UPDATE PRODUCTS ] PASSED [ 59%]
+tests/test_rollback_and_contention.py::test_deadlock_with_secondary_rollback_error_still_returns_safe_503 PASSED [ 61%]
+tests/test_validation.py::test_invalid_quantities[0] PASSED              [ 62%]
+tests/test_validation.py::test_invalid_quantities[-1] PASSED             [ 64%]
+tests/test_validation.py::test_invalid_quantities[1.5] PASSED            [ 65%]
+tests/test_validation.py::test_invalid_quantities[True] PASSED           [ 67%]
+tests/test_validation.py::test_invalid_quantities[2] PASSED              [ 68%]
+tests/test_validation.py::test_invalid_quantities[1000] PASSED           [ 70%]
+tests/test_validation.py::test_invalid_carts[items0] PASSED              [ 71%]
+tests/test_validation.py::test_invalid_carts[items1] PASSED              [ 73%]
+tests/test_validation.py::test_invalid_carts[items2] PASSED              [ 74%]
+tests/test_validation.py::test_invalid_carts[items3] PASSED              [ 76%]
+tests/test_validation.py::test_invalid_carts[items4] PASSED              [ 77%]
+tests/test_validation.py::test_invalid_carts[items5] PASSED              [ 79%]
+tests/test_validation.py::test_duplicates_normalized_and_sorted PASSED   [ 80%]
+tests/test_validation.py::test_invalid_customer_and_address[customer-email-not-an-email] PASSED [ 82%]
+tests/test_validation.py::test_invalid_customer_and_address[customer-first_name-  ] PASSED [ 83%]
+tests/test_validation.py::test_invalid_customer_and_address[customer-phone-123] PASSED [ 85%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-address- ] PASSED [ 86%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-city-] PASSED [ 88%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-state- ] PASSED [ 89%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-zip_code-1] PASSED [ 91%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-country-us] PASSED [ 92%]
+tests/test_validation.py::test_invalid_customer_and_address[shipping-country-USA] PASSED [ 94%]
+tests/test_validation.py::test_unknown_payment_and_extra_fields PASSED   [ 95%]
+tests/test_validation.py::test_whitespace_and_all_payment_methods PASSED [ 97%]
+tests/test_validation.py::test_invalid_quote_and_unknown_route PASSED    [ 98%]
+tests/test_validation.py::test_health_database_outage_is_safe PASSED     [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/starlette/testclient.py:37
+  /home/baqer/Downloads/ShadeCraft-Orchestrator/backend/order-service/.venv/lib/python3.12/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 67 passed, 1 warning in 0.59s =========================
