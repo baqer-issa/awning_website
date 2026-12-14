@@ -1,0 +1,92 @@
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-shadecraft}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Run python3 scripts/create-env.py first}
+      INVENTORY_DB_PASSWORD: ${INVENTORY_DB_PASSWORD:?Inventory database password required}
+      ORDERS_DB_PASSWORD: ${ORDERS_DB_PASSWORD:?Orders database password required}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./database:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: [CMD-SHELL, 'MYSQL_PWD="$$MYSQL_ROOT_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u root -D "$$MYSQL_DATABASE" -Nse "SELECT 1 FROM products LIMIT 1" >/dev/null 2>&1']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 40s
+    restart: unless-stopped
+
+  inventory:
+    build: ./backend/inventory-service
+    environment:
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_NAME: ${MYSQL_DATABASE:-shadecraft}
+      DB_USER: inventory_app
+      DB_PASSWORD: ${INVENTORY_DB_PASSWORD:?Inventory database password required}
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+      start_period: 10s
+    restart: unless-stopped
+
+  orders:
+    build: ./backend/order-service
+    environment:
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_NAME: ${MYSQL_DATABASE:-shadecraft}
+      DB_USER: orders_app
+      DB_PASSWORD: ${ORDERS_DB_PASSWORD:?Orders database password required}
+      INVENTORY_BASE_URL: http://inventory:8000
+      INVENTORY_TIMEOUT_SECONDS: "3"
+    depends_on:
+      db:
+        condition: service_healthy
+      inventory:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+      start_period: 10s
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, http://127.0.0.1:80/health]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+      start_period: 10s
+    restart: unless-stopped
+
+  gateway:
+    build: ./gateway
+    ports:
+      - "127.0.0.1:${GATEWAY_PORT:-8080}:80"
+    depends_on:
+      frontend:
+        condition: service_healthy
+      inventory:
+        condition: service_healthy
+      orders:
+        condition: service_healthy
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, http://127.0.0.1:80/health]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+      start_period: 5s
+    restart: unless-stopped
+
+volumes:
+  db_data:
