@@ -1,0 +1,4 @@
+DATABASE()
+shadecraft_accept
+id	available_quantity
+1	11

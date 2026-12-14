@@ -1,0 +1,8 @@
+test_entrypoint_will_source_script (test_init.InitTests.test_entrypoint_will_source_script) ... ok
+test_schema_seed_and_quoted_grants (test_init.InitTests.test_schema_seed_and_quoted_grants) ... ok
+test_unsafe_database_identifier_rejected (test_init.InitTests.test_unsafe_database_identifier_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.016s
+
+OK

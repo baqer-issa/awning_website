@@ -1,0 +1,74 @@
+inspected_database	mysql_version
+shadecraft_accept	8.4.13
+TABLE_NAME	ENGINE
+categories	InnoDB
+customers	InnoDB
+order_items	InnoDB
+orders	InnoDB
+payments	InnoDB
+products	InnoDB
+shipping_info	InnoDB
+table_count	innodb_count
+7	7
+id	name	price	available_quantity
+1	Retractable Patio Awning	899.99	12
+2	Motorized Luxury Awning	1499.99	8
+3	Window Canopy Awning	249.99	25
+4	Commercial Storefront Awning	1199.99	6
+5	Freestanding Garden Awning	649.99	15
+6	Door Entrance Awning	189.99	20
+7	Vertical Privacy Awning	349.99	10
+8	Pergola Retractable Canopy	1899.99	1
+entity	row_count
+customers	0
+orders	0
+order_items	0
+shipping_info	0
+payments	0
+CONSTRAINT_NAME	CONSTRAINT_TYPE
+name	UNIQUE
+PRIMARY	PRIMARY KEY
+PRIMARY	PRIMARY KEY
+ck_items_line_total	CHECK
+ck_items_quantity	CHECK
+ck_items_unit_price	CHECK
+fk_items_order	FOREIGN KEY
+fk_items_product	FOREIGN KEY
+PRIMARY	PRIMARY KEY
+ck_orders_shipping	CHECK
+ck_orders_status	CHECK
+ck_orders_subtotal	CHECK
+ck_orders_tax	CHECK
+ck_orders_total	CHECK
+confirmation_number	UNIQUE
+fk_orders_customer	FOREIGN KEY
+PRIMARY	PRIMARY KEY
+ck_payments_amount	CHECK
+ck_payments_method	CHECK
+ck_payments_status	CHECK
+fk_payments_order	FOREIGN KEY
+order_id	UNIQUE
+payment_reference	UNIQUE
+PRIMARY	PRIMARY KEY
+ck_products_price	CHECK
+ck_products_specifications	CHECK
+ck_products_stock	CHECK
+fk_products_category	FOREIGN KEY
+PRIMARY	PRIMARY KEY
+sku	UNIQUE
+fk_shipping_order	FOREIGN KEY
+order_id	UNIQUE
+PRIMARY	PRIMARY KEY
+Grants for inventory_app@%
+GRANT USAGE ON *.* TO `inventory_app`@`%`
+GRANT SELECT ON `shadecraft_accept`.`categories` TO `inventory_app`@`%`
+GRANT SELECT ON `shadecraft_accept`.`products` TO `inventory_app`@`%`
+Grants for orders_app@%
+GRANT USAGE ON *.* TO `orders_app`@`%`
+GRANT SELECT ON `shadecraft_accept`.`categories` TO `orders_app`@`%`
+GRANT SELECT, INSERT ON `shadecraft_accept`.`customers` TO `orders_app`@`%`
+GRANT SELECT, INSERT ON `shadecraft_accept`.`order_items` TO `orders_app`@`%`
+GRANT SELECT, INSERT ON `shadecraft_accept`.`orders` TO `orders_app`@`%`
+GRANT SELECT, INSERT ON `shadecraft_accept`.`payments` TO `orders_app`@`%`
+GRANT SELECT, UPDATE (`available_quantity`) ON `shadecraft_accept`.`products` TO `orders_app`@`%`
+GRANT SELECT, INSERT ON `shadecraft_accept`.`shipping_info` TO `orders_app`@`%`
